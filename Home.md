@@ -17,7 +17,7 @@ Ejemplo del Markdown generado
 ### UC Crear city
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear City |
 |Autor: | @Generated |
 |Actor:| Empleado |
@@ -32,9 +32,9 @@ Ejemplo del Markdown generado
 
 
 ### UC Editar city
-| Item | Descripcion |
+| Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar City |
 |Autor: | @Generated |
 |Actor:| Empleado |
@@ -50,7 +50,7 @@ Ejemplo del Markdown generado
 ### UC Consultar city
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Consultar City |
 |Autor: | @Generated |
 |Actor:| Empleado |
@@ -65,7 +65,7 @@ Ejemplo del Markdown generado
 ### UC Eliminar city
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar City |
 |Autor: | @Generated |
 |Actor:| Empleado |
@@ -94,7 +94,7 @@ Ejemplo del Markdown generado
 ### UC Crear country
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear Country |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
@@ -109,9 +109,9 @@ Ejemplo del Markdown generado
 
 
 ### UC Editar country
-| Item | Descripcion |
+| Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar Country |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
@@ -127,7 +127,7 @@ Ejemplo del Markdown generado
 ### UC Consultar country
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Consultar Country |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
@@ -142,7 +142,7 @@ Ejemplo del Markdown generado
 ### UC Eliminar country
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar Country |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
@@ -157,7 +157,7 @@ Ejemplo del Markdown generado
 ### UC Agregar _cities_ de tipo _City_ a Country
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Agregar cities |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
@@ -174,7 +174,7 @@ Ejemplo del Markdown generado
 ### UC Listar _cities_ de tipo _City_ a Country
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Listar cities |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
@@ -189,11 +189,11 @@ Ejemplo del Markdown generado
 ### UC Eliminar _cities_ de tipo _City_ a Country
 | Item | Descripci�n |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
+|Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar cities |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
-|Resumen:| El actor eliminar cities en la aplicaci�n a Country|
+|Resumen:| El actor elimina cities en la aplicaci�n a Country|
 |Precondici�n: | |
 |Curso b�sico de eventos:| 1. El Empleado, Profesor ingresa a la aplicaci�n|
 |                        | 2. EL Empleado, Profesor selecciona la opci�n de eliminar cities para Country.|
