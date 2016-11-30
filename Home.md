@@ -92,7 +92,7 @@ false
  - [Consultar country](#uc-consultar-country)
  - [Editar country](#uc-editar-country)
  - [Eliminar country](#uc-eliminar-country)
- - [UC Agregar _cities_ de tipo _City_ a Country](#uc-agregar-cities-de-tipo-city-a-country)
+ - [Agregar _cities_ de tipo _City_ a Country](#agregar-cities-de-tipo-city-a-country)
 
 
 
@@ -196,6 +196,7 @@ country
 |Caminos de excepciÃ³n ||
 
 
+---***
 
 
 
