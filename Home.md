@@ -196,24 +196,7 @@ country
 |Caminos de excepciÃ³n ||
 
 
----***
 
-### UC Agregar _cities_ de tipo _City_ a Country
-| Item | DescripciÃ³n |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
-|Nombre caso de uso:| Agregar cities |
-|Autor: | @Generated |
-|Actor:| Empleado, Profesor |
-|Resumen:| El actor agrega cities en la aplicaciÃ³n a Country|
-|PrecondiciÃ³n: | |
-|Curso bÃ¡sico de eventos:| 1. El Empleado, Profesor ingresa a la aplicaciÃ³n|
-|                        | 2. EL Empleado, Profesor selecciona la opciÃ³n de Country para agregar .|
-|                        | 3. EL Empleado, Profesor selecciona la opciÃ³n de agregar cities|
-|                        | 4. EL Empleado, Profesor selecciona cities.|
-|                        | 5. Se guardan cambios de Country.|
-|PostcondiciÃ³n:|  |
-|Caminos de excepciÃ³n ||
 
 
 [Volver arriba](#lista-de-entidades)
