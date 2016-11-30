@@ -21,7 +21,7 @@ Welcome to the cruduc wiki!
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de crear User el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de User con los campos de: _name_ , _age_ _bestfriend_ de tipo _User_
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de User con los campos de: _name_ , _age_ , _bestfriend_ de tipo _User_
 |
 |                        | 4. Se guardan cambios de User.|
 |PostcondiciÃ³n:|  |
@@ -39,7 +39,7 @@ Welcome to the cruduc wiki!
 |PrecondiciÃ³n: | |
 |Curso bÃ¡sico de eventos:| 1. El usuario ingresa a la aplicaciÃ³n|
 |                        | 2. EL usuario selecciona la opciÃ³n de editar User el formulario de registro se despliega.|
-|                        | 3. EL usuario digita la informaciÃ³n del formulario de User con los campos de: _name_ , _age_ _bestfriend_ de tipo _User_
+|                        | 3. EL usuario digita la informaciÃ³n del formulario de User con los campos de: _name_ , _age_ , _bestfriend_ de tipo _User_
 |
 |                        | 4. Se guardan cambios de User.|
 |PostcondiciÃ³n:|  |
