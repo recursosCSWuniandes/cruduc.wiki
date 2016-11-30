@@ -83,9 +83,8 @@ false
 
 
 
+
 ---***
-
-
 
 ## Entidad Country - Casos de Uso
  - [Crear country](#uc-crear-country)
@@ -93,6 +92,8 @@ false
  - [Editar country](#uc-editar-country)
  - [Eliminar country](#uc-eliminar-country)
  - [Agregar _cities_ de tipo _City_ a Country](#uc-agregar-cities-de-tipo-city-a-country)
+ - [Listar _cities_ de tipo _City_ a Country](#uc-listar-cities-de-tipo-city-a-country)
+ - [Eliminar _cities_ de tipo _City_ a Country](#uc-eliminar-cities-de-tipo-city-a-country)
 
 
 
@@ -178,6 +179,7 @@ Many2One: false
 Many2Many: false
 
 country
+
 ### UC Agregar _cities_ de tipo _City_ a Country
 | Item | DescripciÃ³n |
 |----------------------|-------------------------------------------|
@@ -194,27 +196,40 @@ country
 |                        | 5. Se guardan cambios de Country.|
 |PostcondiciÃ³n:|  |
 |Caminos de excepciÃ³n ||
+
+### UC Listar _cities_ de tipo _City_ a Country
+| Item | DescripciÃ³n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R0 |
+|Nombre caso de uso:| Listar cities |
+|Autor: | @Generated |
+|Actor:| Empleado, Profesor |
+|Resumen:| El actor lista cities en la aplicaciÃ³n a Country|
+|PrecondiciÃ³n: | |
+|Curso bÃ¡sico de eventos:| 1. El Empleado, Profesor ingresa a la aplicaciÃ³n|
+|                        | 2. EL Empleado, Profesor selecciona la opciÃ³n de listar Country.|
+|                        | 3. La aplicaciÃ³n muestra la informaciÃ³n de cities asociadas a Country.|
+|PostcondiciÃ³n:|  |
+|Caminos de excepciÃ³n ||
+
+### UC Eliminar _cities_ de tipo _City_ a Country
+| Item | DescripciÃ³n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R0 |
+|Nombre caso de uso:| Eliminar cities |
+|Autor: | @Generated |
+|Actor:| Empleado, Profesor |
+|Resumen:| El actor eliminar cities en la aplicaciÃ³n a Country|
+|PrecondiciÃ³n: | |
+|Curso bÃ¡sico de eventos:| 1. El Empleado, Profesor ingresa a la aplicaciÃ³n|
+|                        | 2. EL Empleado, Profesor selecciona la opciÃ³n de eliminar cities para Country.|
+|                        | 3. La aplicaciÃ³n elimina cities de Country.|
+|PostcondiciÃ³n:|  |
+|Caminos de excepciÃ³n ||
+
 
 
 ---***
-
-### UC Agregar _cities_ de tipo _City_ a Country
-| Item | DescripciÃ³n |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
-|Nombre caso de uso:| Agregar cities |
-|Autor: | @Generated |
-|Actor:| Empleado, Profesor |
-|Resumen:| El actor agrega cities en la aplicaciÃ³n a Country|
-|PrecondiciÃ³n: | |
-|Curso bÃ¡sico de eventos:| 1. El Empleado, Profesor ingresa a la aplicaciÃ³n|
-|                        | 2. EL Empleado, Profesor selecciona la opciÃ³n de Country para agregar .|
-|                        | 3. EL Empleado, Profesor selecciona la opciÃ³n de agregar cities|
-|                        | 4. EL Empleado, Profesor selecciona cities.|
-|                        | 5. Se guardan cambios de Country.|
-|PostcondiciÃ³n:|  |
-|Caminos de excepciÃ³n ||
-
 
 [Volver arriba](#lista-de-entidades)
 
