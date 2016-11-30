@@ -21,7 +21,7 @@ Ejemplo del Markdown generado
 |Nombre caso de uso:| Crear City |
 |Autor: | @Generated |
 |Actor:| Empleado |
-|Resumen:| El actor crea City en la aplicaci�n |
+|Resumen:| El actor crea City en la aplicación |
 |Precondici�n: | |
 |Curso b�sico de eventos:| 1. El Empleado ingresa a la aplicaci�n|
 |                        | 2. EL Empleado selecciona la opci�n de crear City el formulario de registro se despliega.|
