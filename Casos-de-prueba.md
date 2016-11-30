@@ -21,3 +21,7 @@ _Se comparta igual que el caso 2a_
 _Se comparta igual que el caso 2c_
 
 ![caso2d](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso2d.png)
+
+##Caso 3
+
+![caso3](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso3.png)
