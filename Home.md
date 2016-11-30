@@ -92,7 +92,7 @@ false
  - [Consultar country](#uc-consultar-country)
  - [Editar country](#uc-editar-country)
  - [Eliminar country](#uc-eliminar-country)
- - [UC Agregar _cities_ de tipo _City_ a Country](#uc-agregar-_cities_-de-tipo-_City_-a-Country)
+ - [UC Agregar _cities_ de tipo _City_ a Country](#uc-agregar-cities-de-tipo-City-a-Country)
 
 
 
