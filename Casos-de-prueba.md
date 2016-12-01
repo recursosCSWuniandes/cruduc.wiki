@@ -2,7 +2,7 @@
 
 ![caso1](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso1.png)
 
-* [Caso 1](Caso 1)
+* [Ver ejemplo código markdown generado Caso 1](Caso 1)
 
 ##Caso 2a
 
