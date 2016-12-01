@@ -86,7 +86,6 @@ Caso 4
  - [Consultar member](#uc-consultar-member)
  - [Editar member](#uc-editar-member)
  - [Eliminar member](#uc-eliminar-member)
-
  - [Crear _addresses_ de tipo _Address_ a Member](#uc-crear-addresses-de-tipo-address-a-member)
  - [Editar _addresses_ de tipo _Address_ a Member](#uc-editar-addresses-de-tipo-address-a-member)
  - [Eliminar _addresses_ de tipo _Address_ a Member](#uc-eliminar-addresses-de-tipo-address-a-member)
