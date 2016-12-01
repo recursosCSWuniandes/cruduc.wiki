@@ -11,6 +11,8 @@ Caso 3
  - [Eliminar city](#uc-eliminar-city)
 
 
+
+
 ### UC Crear city
 | Item | Descripción |
 |----------------------|-------------------------------------------|
@@ -76,11 +78,19 @@ Caso 3
 
 
 
+
+
 ## Entidad Country - Casos de Uso
  - [Crear country](#uc-crear-country)
  - [Consultar country](#uc-consultar-country)
  - [Editar country](#uc-editar-country)
  - [Eliminar country](#uc-eliminar-country)
+ - [Agregar _cities_ de tipo _City_ a Country](#uc-agregar-cities-de-tipo-city-a-country)
+ - [Listar _cities_ de tipo _City_ a Country](#uc-listar-cities-de-tipo-city-a-country)
+ - [Eliminar _cities_ de tipo _City_ a Country](#uc-eliminar-cities-de-tipo-city-a-country)
+
+
+
 
 
 ### UC Crear country
@@ -145,6 +155,55 @@ Caso 3
 |                        | 3. La aplicación eliminar Country.|
 |Postcondición:|  |
 |Caminos de excepción ||
+
+### UC Agregar _cities_ de tipo _City_ a Country
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Agregar cities |
+|Autor: | @Generated |
+|Actor:| Empleado |
+|Resumen:| El actor agrega cities en la aplicación a Country|
+|Precondición: | |
+|Curso bósico de eventos:| 1. El Empleado ingresa a la aplicación|
+|                        | 2. EL Empleado selecciona la opción de Country para agregar .|
+|                        | 3. EL Empleado selecciona la opción de agregar cities|
+|                        | 4. EL Empleado selecciona cities.|
+|                        | 5. Se guardan cambios de Country.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Listar _cities_ de tipo _City_ a Country
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Listar cities |
+|Autor: | @Generated |
+|Actor:| Empleado |
+|Resumen:| El actor lista cities en la aplicación a Country|
+|Precondición: | |
+|Curso bósico de eventos:| 1. El Empleado ingresa a la aplicación|
+|                        | 2. EL Empleado selecciona la opción de listar Country.|
+|                        | 3. La aplicación muestra la información de cities asociadas a Country.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Eliminar _cities_ de tipo _City_ a Country
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Eliminar cities |
+|Autor: | @Generated |
+|Actor:| Empleado |
+|Resumen:| El actor elimina cities en la aplicación a Country|
+|Precondición: | |
+|Curso bósico de eventos:| 1. El Empleado ingresa a la aplicación|
+|                        | 2. EL Empleado selecciona la opción de eliminar cities para Country.|
+|                        | 3. La aplicación elimina cities de Country.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+
 
 
 
