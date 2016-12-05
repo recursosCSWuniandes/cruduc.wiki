@@ -10,7 +10,7 @@ El modelo representa la clase __User__ y que tiene los atributos id, name y age.
 
 ![caso2a](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso2a.png)
 
-El modelo representa la clase __User__ con los atributos id, name, birthDate y bestFriendId, el cual es otro usuario que viene siendo el mejor amigo de este.
+El modelo representa la clase __User__ con los atributos id, name, age y bestfriend, el cual es otro usuario que viene siendo el mejor amigo de este.
 
 * [Ver ejemplo código markdown generado Caso 2a](Caso 2a)
 
