@@ -49,3 +49,9 @@ _Se comparta igual que el caso 2c_
 ![caso5](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso5.png)
 
 * [Ver ejemplo código markdown generado Caso 5](Caso 5)
+
+##Caso 6
+
+![caso6](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso6.png)
+
+* [Ver ejemplo código markdown generado Caso 6](Caso 6)
