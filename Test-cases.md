@@ -88,10 +88,14 @@ El modelo representa clase __Member__ y tiene los atributos id, name, firstName,
 
 ![caso7](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso7.png)
 
+El modelo representa la clase __ChampionShip__ con los atributos id, name, startDate y endDate. La clase __Referee__ con los atributos id, ageOfExperience, name, firstName, lastName, birthDate, enable y docNumber. Los campeonatos tienen dos tipos de árbitros: Los árbitros principales (__referees__) y los árbitros asistentes (__secondary referees__).
+
 * [Ver ejemplo código markdown generado Caso 7](Caso 7)
 
 ##Caso 8
 
 ![caso8](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso8.png)
+
+El modelo representa la clase __ChampionShip__ con los atributos id, name, startDate y endDate. La clase __Stadium__ con los atributos id, name y capacity. La clase __Referee__ con los atributos id, ageOfExperience, name, firstName, lastName, birthDate, enable y docNumber.
 
 * [Ver ejemplo código markdown generado Caso 8](Caso 8)
