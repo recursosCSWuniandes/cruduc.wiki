@@ -50,6 +50,8 @@ El modelo representa la clase __Country__ con los atributos id, name, population
 
 ![caso4](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso4.png)
 
+El modelo representa la clase __Member__ con los atributos id, name, firstName, lastName y la clase __Address__ con los atributos id, street, y avenue.
+
 * [Ver ejemplo código markdown generado Caso 4](Caso 4)
 
 ##Caso 5
