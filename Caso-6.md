@@ -20,7 +20,6 @@ Caso 6
 
 
 
-
 ### UC Crear member
 | Item | Descripción |
 |----------------------|-------------------------------------------|
@@ -28,12 +27,12 @@ Caso 6
 |Nombre caso de uso:| Crear Member |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor crea Member en la aplicación |
+|Resumen:| El actor crea Member en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de crear Member el formulario de registro se despliega.|
 |                        | 3. EL Agent digita la información del formulario de Member con los campos de: _name_ , _firstName_ , _lastName_ , _birthDate_ , _docNumber_ , _partner_ de tipo _Member_
-|                        
+.|                        
 |                        | 4. Se guardan cambios de Member.|
 |Postcondición:|  |
 |Caminos de excepción | |
@@ -46,12 +45,12 @@ Caso 6
 |Nombre caso de uso:| Editar Member |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor edita Member en la aplicación |
+|Resumen:| El actor edita Member en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de editar Member el formulario de registro se despliega.|
 |                        | 3. EL Agent digita la información del formulario de Member con los campos de: _name_ , _firstName_ , _lastName_ , _birthDate_ , _docNumber_ , _partner_ de tipo _Member_
-|
+.|
 |                        | 4. Se guardan cambios de Member.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -63,9 +62,9 @@ Caso 6
 |Nombre caso de uso:| Consultar Member |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor consulta Member en la aplicación |
+|Resumen:| El actor consulta Member en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de listar Member.|
 |                        | 3. La aplicación muestra la información de Member.|
 |Postcondición:|  |
@@ -78,14 +77,13 @@ Caso 6
 |Nombre caso de uso:| Eliminar Member |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor elimina Member en la aplicación |
+|Resumen:| El actor elimina Member en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de eliminar Member.|
 |                        | 3. La aplicación eliminar Member.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ### UC Agregar _sports_ de tipo _Sport_ a Member
@@ -95,11 +93,11 @@ Caso 6
 |Nombre caso de uso:| Agregar sports |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor agrega sports en la aplicación a Member|
+|Resumen:| El actor agrega sports en la aplicación a Member.|
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de Member para agregar .|
-|                        | 3. EL Agent selecciona la opción de agregar sports|
+|                        | 3. EL Agent selecciona la opción de agregar sports.|
 |                        | 4. EL Agent selecciona sports.|
 |                        | 5. Se guardan cambios de Member.|
 |Postcondición:|  |
@@ -112,9 +110,9 @@ Caso 6
 |Nombre caso de uso:| Listar sports |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor lista sports en la aplicación a Member|
+|Resumen:| El actor lista sports en la aplicación a Member.|
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de listar Member.|
 |                        | 3. La aplicación muestra la información de sports asociadas a Member.|
 |Postcondición:|  |
@@ -127,13 +125,15 @@ Caso 6
 |Nombre caso de uso:| Eliminar sports |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor elimina sports en la aplicación a Member|
+|Resumen:| El actor elimina sports en la aplicación a Member.|
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de eliminar sports para Member.|
 |                        | 3. La aplicación elimina sports de Member.|
 |Postcondición:|  |
 |Caminos de excepción ||
+
+
 
 
 
@@ -144,11 +144,11 @@ Caso 6
 |Nombre caso de uso:| Crear addresses |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor crea addresses en la aplicación a Member|
+|Resumen:| El actor crea addresses en la aplicación a Member.|
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de Member.|
-|                        | 3. EL Agent selecciona la opción de crear Address|
+|                        | 3. EL Agent selecciona la opción de crear Address.|
 |                        | 4. EL Agent completa el formulario de Address.|
 |                        | 5. Se guardan cambios de Member.|
 |Postcondición:|  |
@@ -161,11 +161,11 @@ Caso 6
 |Nombre caso de uso:| Editar addresses |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor edita addresses en la aplicación a Member|
+|Resumen:| El actor edita addresses en la aplicación a Member.|
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de Member.|
-|                        | 3. EL Agent selecciona la opción de editar Address|
+|                        | 3. EL Agent selecciona la opción de editar Address.|
 |                        | 4. EL Agent completa el formulario de Address.|
 |                        | 5. Se guardan cambios de Member.|
 |Postcondición:|  |
@@ -178,9 +178,9 @@ Caso 6
 |Nombre caso de uso:| Eliminar addresses |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor elimina addresses en la aplicación a Member|
+|Resumen:| El actor elimina addresses en la aplicación a Member.|
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de Member.|
 |                        | 3. EL Agent selecciona la opción de eliminar Address.|
 |                        | 4. La aplicación elimina Address de Member.|
@@ -194,14 +194,13 @@ Caso 6
 |Nombre caso de uso:| Listar addresses |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor lista addresses en la aplicación a Member|
+|Resumen:| El actor lista addresses en la aplicación a Member.|
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción Member.|
 |                        | 3. La aplicación muestra la información de addresses asociadas a Member.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad Address - Casos de Uso
@@ -222,11 +221,11 @@ Caso 6
 |Nombre caso de uso:| Crear Address |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor crea Address en la aplicación |
+|Resumen:| El actor crea Address en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de crear Address el formulario de registro se despliega.|
-|                        | 3. EL Agent digita la información del formulario de Address con los campos de: _street_ , _avenue_ |                        
+|                        | 3. EL Agent digita la información del formulario de Address con los campos de: _street_ , _avenue_ .|                        
 |                        | 4. Se guardan cambios de Address.|
 |Postcondición:|  |
 |Caminos de excepción | |
@@ -239,11 +238,11 @@ Caso 6
 |Nombre caso de uso:| Editar Address |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor edita Address en la aplicación |
+|Resumen:| El actor edita Address en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de editar Address el formulario de registro se despliega.|
-|                        | 3. EL Agent digita la información del formulario de Address con los campos de: _street_ , _avenue_ |
+|                        | 3. EL Agent digita la información del formulario de Address con los campos de: _street_ , _avenue_ .|
 |                        | 4. Se guardan cambios de Address.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -255,9 +254,9 @@ Caso 6
 |Nombre caso de uso:| Consultar Address |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor consulta Address en la aplicación |
+|Resumen:| El actor consulta Address en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de listar Address.|
 |                        | 3. La aplicación muestra la información de Address.|
 |Postcondición:|  |
@@ -270,9 +269,9 @@ Caso 6
 |Nombre caso de uso:| Eliminar Address |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor elimina Address en la aplicación |
+|Resumen:| El actor elimina Address en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de eliminar Address.|
 |                        | 3. La aplicación eliminar Address.|
 |Postcondición:|  |
@@ -300,11 +299,11 @@ Caso 6
 |Nombre caso de uso:| Crear Sport |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor crea Sport en la aplicación |
+|Resumen:| El actor crea Sport en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de crear Sport el formulario de registro se despliega.|
-|                        | 3. EL Agent digita la información del formulario de Sport con los campos de: _name_ , _minAge_ , _maxAge_ |                        
+|                        | 3. EL Agent digita la información del formulario de Sport con los campos de: _name_ , _minAge_ , _maxAge_ .|                        
 |                        | 4. Se guardan cambios de Sport.|
 |Postcondición:|  |
 |Caminos de excepción | |
@@ -317,11 +316,11 @@ Caso 6
 |Nombre caso de uso:| Editar Sport |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor edita Sport en la aplicación |
+|Resumen:| El actor edita Sport en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de editar Sport el formulario de registro se despliega.|
-|                        | 3. EL Agent digita la información del formulario de Sport con los campos de: _name_ , _minAge_ , _maxAge_ |
+|                        | 3. EL Agent digita la información del formulario de Sport con los campos de: _name_ , _minAge_ , _maxAge_ .|
 |                        | 4. Se guardan cambios de Sport.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -333,9 +332,9 @@ Caso 6
 |Nombre caso de uso:| Consultar Sport |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor consulta Sport en la aplicación |
+|Resumen:| El actor consulta Sport en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de listar Sport.|
 |                        | 3. La aplicación muestra la información de Sport.|
 |Postcondición:|  |
@@ -348,9 +347,9 @@ Caso 6
 |Nombre caso de uso:| Eliminar Sport |
 |Autor: | @Generated |
 |Actor:| Agent |
-|Resumen:| El actor elimina Sport en la aplicación |
+|Resumen:| El actor elimina Sport en la aplicación. |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación|
+|Curso bósico de eventos:| 1. El Agent ingresa a la aplicación.|
 |                        | 2. EL Agent selecciona la opción de eliminar Sport.|
 |                        | 3. La aplicación eliminar Sport.|
 |Postcondición:|  |
