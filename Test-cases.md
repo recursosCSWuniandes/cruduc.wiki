@@ -42,6 +42,8 @@ _Se comparta igual que el caso 2c_
 
 ![caso3](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso3.png)
 
+El modelo representa la clase __Country__ con los atributos id, name, population y la clase __City__ con los atributos id, name, population. En este caso, se observa que un objeto de tipo __Country__ agrega muchos objetos de tipo __City__.
+
 * [Ver ejemplo código markdown generado Caso 3](Caso 3)
 
 ##Caso 4
