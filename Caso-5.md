@@ -10,9 +10,6 @@ Caso 5
  - [Consultar championship](#uc-consultar-championship)
  - [Editar championship](#uc-editar-championship)
  - [Eliminar championship](#uc-eliminar-championship)
-
-
-
  - [Crear _prize_ de tipo _Prize_ a ChampionShip](#uc-crear-prize-de-tipo-prize-a-championship)
  - [Editar _prize_ de tipo _Prize_ a ChampionShip](#uc-editar-prize-de-tipo-prize-a-championship)
  - [Eliminar _prize_ de tipo _Prize_ a ChampionShip](#uc-eliminar-prize-de-tipo-prize-a-championship)
