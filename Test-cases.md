@@ -2,6 +2,8 @@
 
 ![caso1](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso1.png)
 
+El modelo representa la clase User y que tiene los atributos name, minAge y maxAge.
+
 * [Ver ejemplo código markdown generado Caso 1](Caso 1)
 
 ##Caso 2a
