@@ -26,6 +26,8 @@ _Se comparta igual que el caso 2a_
 
 ![caso2c](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso2c.png)
 
+El modelo representa la situación especial en el que se tiene la clase __City__ con los atributos id, name, population, y la clase __Country__ con los mismos atributos. La clase __City__ tienen también el atributo countryId que representa a un objeto de la clase __Country__
+
 * [Ver ejemplo código markdown generado Caso 2c](Caso 2c)
 
 ##Caso 2d
