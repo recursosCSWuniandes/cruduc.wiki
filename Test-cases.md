@@ -1,3 +1,17 @@
+# Lista de casos de prueba
+-  [Caso 1](#caso-1)
+-  [Caso 2a](#caso-2a)
+-  [Caso 2b](#caso-2b)
+-  [Caso 2c](#caso-2c)
+-  [Caso 2d](#caso-2d)
+-  [Caso 3](#caso-3)
+-  [Caso 4](#caso-4)
+-  [Caso 5](#caso-5)
+-  [Caso 6](#caso-6)
+-  [Caso 7](#caso-7)
+-  [Caso 8](#caso-8)
+
+
 ##Caso 1
 
 ![caso1](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso1.png)
