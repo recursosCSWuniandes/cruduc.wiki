@@ -58,6 +58,8 @@ El modelo representa la clase __Member__ con los atributos id, name, firstName, 
 
 ![caso5](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso5.png)
 
+El modelo representa la clase __ChampionShip__ con los atributos id, name, startDate y endDate. La clase __Prize__ con los atributos id y name. La clase __Record__ con los atributos id, name y record.
+
 * [Ver ejemplo código markdown generado Caso 5](Caso 5)
 
 ##Caso 6
