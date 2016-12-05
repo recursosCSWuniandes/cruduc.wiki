@@ -81,3 +81,15 @@ El modelo representa la clase __ChampionShip__ con los atributos id, name, start
 ![caso6](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso6.png)
 
 * [Ver ejemplo código markdown generado Caso 6](Caso 6)
+
+##Caso 7
+
+![caso7](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso7.png)
+
+* [Ver ejemplo código markdown generado Caso 7](Caso 7)
+
+##Caso 8
+
+![caso8](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso8.png)
+
+* [Ver ejemplo código markdown generado Caso 8](Caso 8)
