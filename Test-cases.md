@@ -80,6 +80,8 @@ El modelo representa la clase __ChampionShip__ con los atributos id, name, start
 
 ![caso6](https://github.com/recursosCSWuniandes/cruduc/blob/master/images/caso6.png)
 
+El modelo representa clase __Member__ y tiene los atributos id, name, firstName, lastName, birthDate, docNumber y partner. Este último es el id de otro miembro el cual representa su pareja. La clase __Address__ con los atributos id, street y avenue. La clase __Sport__ con los atributos id, name, minAge y maxAge.
+
 * [Ver ejemplo código markdown generado Caso 6](Caso 6)
 
 ##Caso 7
