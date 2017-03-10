@@ -66,24 +66,24 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
  - [Editar feria](#uc-editar-feria)
  - [Eliminar feria](#uc-eliminar-feria)
 
- - [Agregar _boleta_ de tipo _Boleta_ a Feria](#uc-agregar-boleta-de-tipo-boleta-a-feria)
- - [Listar _boleta_ de tipo _Boleta_ a Feria](#uc-listar-boleta-de-tipo-boleta-a-feria)
- - [Eliminar _boleta_ de tipo _Boleta_ a Feria](#uc-eliminar-boleta-de-tipo-boleta-a-feria)
 
 
 
+ - [Agregar _boleta_ a Feria](#uc-agregar-boleta-a-feria)
+ - [Listar _boleta_  a Feria](#uc-listar-boleta-a-feria)
+ - [Eliminar _boleta_ a Feria](#uc-eliminar-boleta-a-feria)
+
+ - [Crear _pabellon_ de tipo _Pabellon_ a Feria](#uc-crear-pabellon-a-feria)
+ - [Editar _pabellon_ de tipo _Pabellon_ a Feria](#uc-editar-pabellon-a-feria)
+ - [Eliminar _pabellon_ de tipo _Pabellon_ a Feria](#uc-eliminar-pabellon-a-feria)
+ - [Listar _pabellon_ de tipo _Pabellon_ a Feria](#uc-listar-pabellon-a-feria)
+ - [Crear _salon_ de tipo _Salon_ a Feria](#uc-crear-salon-a-feria)
+ - [Editar _salon_ de tipo _Salon_ a Feria](#uc-editar-salon-a-feria)
+ - [Eliminar _salon_ de tipo _Salon_ a Feria](#uc-eliminar-salon-a-feria)
+ - [Listar _salon_ de tipo _Salon_ a Feria](#uc-listar-salon-a-feria)
 
 
 
-
- - [Crear _pabellon_ de tipo _Pabellon_ a Feria](#uc-crear-pabellon-de-tipo-pabellon-a-feria)
- - [Editar _pabellon_ de tipo _Pabellon_ a Feria](#uc-editar-pabellon-de-tipo-pabellon-a-feria)
- - [Eliminar _pabellon_ de tipo _Pabellon_ a Feria](#uc-eliminar-pabellon-de-tipo-pabellon-a-feria)
- - [Listar _pabellon_ de tipo _Pabellon_ a Feria](#uc-listar-pabellon-de-tipo-pabellon-a-feria)
- - [Crear _salon_ de tipo _Salon_ a Feria](#uc-crear-salon-de-tipo-salon-a-feria)
- - [Editar _salon_ de tipo _Salon_ a Feria](#uc-editar-salon-de-tipo-salon-a-feria)
- - [Eliminar _salon_ de tipo _Salon_ a Feria](#uc-eliminar-salon-de-tipo-salon-a-feria)
- - [Listar _salon_ de tipo _Salon_ a Feria](#uc-listar-salon-de-tipo-salon-a-feria)
 
 
 ### UC Crear feria
@@ -151,7 +151,10 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC Agregar _boleta_ de tipo _Boleta_ a Feria
+
+
+
+### UC Agregar _boleta_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -168,7 +171,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _boleta_ de tipo _Boleta_ a Feria
+### UC Listar _boleta_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -183,7 +186,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Eliminar _boleta_ de tipo _Boleta_ a Feria
+### UC Eliminar _boleta_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -199,13 +202,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Caminos de excepción ||
 
 
-
-
-
-
-
-
-### UC crear _pabellon_ de tipo _Pabellon_ a Feria
+### UC crear _pabellon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -222,7 +219,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _pabellon_ de tipo _Pabellon_ a Feria
+### UC editar _pabellon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -239,7 +236,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _pabellon_ de tipo _Pabellon_ a Feria
+### UC eliminar _pabellon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -255,7 +252,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _pabellon_ de tipo _Pabellon_ a Feria
+### UC Listar _pabellon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -269,7 +266,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de pabellon asociadas a Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
-### UC crear _salon_ de tipo _Salon_ a Feria
+### UC crear _salon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -286,7 +283,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _salon_ de tipo _Salon_ a Feria
+### UC editar _salon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -303,7 +300,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _salon_ de tipo _Salon_ a Feria
+### UC eliminar _salon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -319,7 +316,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _salon_ de tipo _Salon_ a Feria
+### UC Listar _salon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -333,6 +330,9 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de salon asociadas a Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
+
+
+
 
 
 ## Entidad Ciudad - Casos de Uso
@@ -425,10 +425,10 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _obra_ de tipo _Obra_ a Artesano](#uc-crear-obra-de-tipo-obra-a-artesano)
- - [Editar _obra_ de tipo _Obra_ a Artesano](#uc-editar-obra-de-tipo-obra-a-artesano)
- - [Eliminar _obra_ de tipo _Obra_ a Artesano](#uc-eliminar-obra-de-tipo-obra-a-artesano)
- - [Listar _obra_ de tipo _Obra_ a Artesano](#uc-listar-obra-de-tipo-obra-a-artesano)
+ - [Crear _obra_ de tipo _Obra_ a Artesano](#uc-crear-obra-a-artesano)
+ - [Editar _obra_ de tipo _Obra_ a Artesano](#uc-editar-obra-a-artesano)
+ - [Eliminar _obra_ de tipo _Obra_ a Artesano](#uc-eliminar-obra-a-artesano)
+ - [Listar _obra_ de tipo _Obra_ a Artesano](#uc-listar-obra-a-artesano)
 
 
 
@@ -502,7 +502,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _obra_ de tipo _Obra_ a Artesano
+### UC crear _obra_ a Artesano
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -519,7 +519,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _obra_ de tipo _Obra_ a Artesano
+### UC editar _obra_ a Artesano
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -536,7 +536,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _obra_ de tipo _Obra_ a Artesano
+### UC eliminar _obra_ a Artesano
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -552,7 +552,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _obra_ de tipo _Obra_ a Artesano
+### UC Listar _obra_ a Artesano
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -749,11 +749,11 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _comentarios_ de tipo _Comentario_ a Obra](#uc-crear-comentarios-de-tipo-comentario-a-obra)
- - [Editar _comentarios_ de tipo _Comentario_ a Obra](#uc-editar-comentarios-de-tipo-comentario-a-obra)
- - [Eliminar _comentarios_ de tipo _Comentario_ a Obra](#uc-eliminar-comentarios-de-tipo-comentario-a-obra)
- - [Listar _comentarios_ de tipo _Comentario_ a Obra](#uc-listar-comentarios-de-tipo-comentario-a-obra)
 
+ - [Crear _comentarios_ de tipo _Comentario_ a Obra](#uc-crear-comentarios-a-obra)
+ - [Editar _comentarios_ de tipo _Comentario_ a Obra](#uc-editar-comentarios-a-obra)
+ - [Eliminar _comentarios_ de tipo _Comentario_ a Obra](#uc-eliminar-comentarios-a-obra)
+ - [Listar _comentarios_ de tipo _Comentario_ a Obra](#uc-listar-comentarios-a-obra)
 
 
 ### UC Crear obra
@@ -826,7 +826,8 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _comentarios_ de tipo _Comentario_ a Obra
+
+### UC crear _comentarios_ a Obra
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -843,7 +844,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _comentarios_ de tipo _Comentario_ a Obra
+### UC editar _comentarios_ a Obra
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -860,7 +861,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _comentarios_ de tipo _Comentario_ a Obra
+### UC eliminar _comentarios_ a Obra
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -876,7 +877,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _comentarios_ de tipo _Comentario_ a Obra
+### UC Listar _comentarios_ a Obra
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -890,7 +891,6 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de comentarios asociadas a Obra.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad Conferencia - Casos de Uso
@@ -1236,12 +1236,12 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-crear-espectaculo-de-tipo-espectaculo-a-festival)
- - [Editar _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-editar-espectaculo-de-tipo-espectaculo-a-festival)
- - [Eliminar _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-eliminar-espectaculo-de-tipo-espectaculo-a-festival)
- - [Listar _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-listar-espectaculo-de-tipo-espectaculo-a-festival)
 
 
+ - [Crear _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-crear-espectaculo-a-festival)
+ - [Editar _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-editar-espectaculo-a-festival)
+ - [Eliminar _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-eliminar-espectaculo-a-festival)
+ - [Listar _espectaculo_ de tipo _Espectaculo_ a Festival](#uc-listar-espectaculo-a-festival)
 
 
 ### UC Crear festival
@@ -1313,7 +1313,9 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _espectaculo_ de tipo _Espectaculo_ a Festival
+
+
+### UC crear _espectaculo_ a Festival
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -1330,7 +1332,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _espectaculo_ de tipo _Espectaculo_ a Festival
+### UC editar _espectaculo_ a Festival
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -1347,7 +1349,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _espectaculo_ de tipo _Espectaculo_ a Festival
+### UC eliminar _espectaculo_ a Festival
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -1363,7 +1365,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _espectaculo_ de tipo _Espectaculo_ a Festival
+### UC Listar _espectaculo_ a Festival
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -1377,8 +1379,6 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de espectaculo asociadas a Festival.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
-
 
 
 ## Entidad Ciudad - Casos de Uso
@@ -1550,12 +1550,12 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _programacion_ de tipo _Programacion_ a Lugar](#uc-crear-programacion-de-tipo-programacion-a-lugar)
- - [Editar _programacion_ de tipo _Programacion_ a Lugar](#uc-editar-programacion-de-tipo-programacion-a-lugar)
- - [Eliminar _programacion_ de tipo _Programacion_ a Lugar](#uc-eliminar-programacion-de-tipo-programacion-a-lugar)
- - [Listar _programacion_ de tipo _Programacion_ a Lugar](#uc-listar-programacion-de-tipo-programacion-a-lugar)
 
 
+ - [Crear _programacion_ de tipo _Programacion_ a Lugar](#uc-crear-programacion-a-lugar)
+ - [Editar _programacion_ de tipo _Programacion_ a Lugar](#uc-editar-programacion-a-lugar)
+ - [Eliminar _programacion_ de tipo _Programacion_ a Lugar](#uc-eliminar-programacion-a-lugar)
+ - [Listar _programacion_ de tipo _Programacion_ a Lugar](#uc-listar-programacion-a-lugar)
 
 
 ### UC Crear lugar
@@ -1627,7 +1627,9 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _programacion_ de tipo _Programacion_ a Lugar
+
+
+### UC crear _programacion_ a Lugar
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -1644,7 +1646,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _programacion_ de tipo _Programacion_ a Lugar
+### UC editar _programacion_ a Lugar
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -1661,7 +1663,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _programacion_ de tipo _Programacion_ a Lugar
+### UC eliminar _programacion_ a Lugar
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -1677,7 +1679,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _programacion_ de tipo _Programacion_ a Lugar
+### UC Listar _programacion_ a Lugar
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -1691,8 +1693,6 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de programacion asociadas a Lugar.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
-
 
 
 ## Entidad Programacion - Casos de Uso
@@ -2033,11 +2033,11 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _comentario_ de tipo _Comentario_ a Espectaculo](#uc-crear-comentario-de-tipo-comentario-a-espectaculo)
- - [Editar _comentario_ de tipo _Comentario_ a Espectaculo](#uc-editar-comentario-de-tipo-comentario-a-espectaculo)
- - [Eliminar _comentario_ de tipo _Comentario_ a Espectaculo](#uc-eliminar-comentario-de-tipo-comentario-a-espectaculo)
- - [Listar _comentario_ de tipo _Comentario_ a Espectaculo](#uc-listar-comentario-de-tipo-comentario-a-espectaculo)
 
+ - [Crear _comentario_ de tipo _Comentario_ a Espectaculo](#uc-crear-comentario-a-espectaculo)
+ - [Editar _comentario_ de tipo _Comentario_ a Espectaculo](#uc-editar-comentario-a-espectaculo)
+ - [Eliminar _comentario_ de tipo _Comentario_ a Espectaculo](#uc-eliminar-comentario-a-espectaculo)
+ - [Listar _comentario_ de tipo _Comentario_ a Espectaculo](#uc-listar-comentario-a-espectaculo)
 
 
 ### UC Crear espectaculo
@@ -2114,7 +2114,8 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _comentario_ de tipo _Comentario_ a Espectaculo
+
+### UC crear _comentario_ a Espectaculo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -2131,7 +2132,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _comentario_ de tipo _Comentario_ a Espectaculo
+### UC editar _comentario_ a Espectaculo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -2148,7 +2149,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _comentario_ de tipo _Comentario_ a Espectaculo
+### UC eliminar _comentario_ a Espectaculo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -2164,7 +2165,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _comentario_ de tipo _Comentario_ a Espectaculo
+### UC Listar _comentario_ a Espectaculo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -2178,7 +2179,6 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de comentario asociadas a Espectaculo.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad Comentario - Casos de Uso
@@ -2532,17 +2532,17 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-crear-caracteristica-de-tipo-caracteristica-a-paseo)
- - [Editar _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-editar-caracteristica-de-tipo-caracteristica-a-paseo)
- - [Eliminar _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-eliminar-caracteristica-de-tipo-caracteristica-a-paseo)
- - [Listar _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-listar-caracteristica-de-tipo-caracteristica-a-paseo)
- - [Crear _fecha_ de tipo _Fecha_ a Paseo](#uc-crear-fecha-de-tipo-fecha-a-paseo)
- - [Editar _fecha_ de tipo _Fecha_ a Paseo](#uc-editar-fecha-de-tipo-fecha-a-paseo)
- - [Eliminar _fecha_ de tipo _Fecha_ a Paseo](#uc-eliminar-fecha-de-tipo-fecha-a-paseo)
- - [Listar _fecha_ de tipo _Fecha_ a Paseo](#uc-listar-fecha-de-tipo-fecha-a-paseo)
+ - [Crear _fecha_ de tipo _Fecha_ a Paseo](#uc-crear-fecha-a-paseo)
+ - [Editar _fecha_ de tipo _Fecha_ a Paseo](#uc-editar-fecha-a-paseo)
+ - [Eliminar _fecha_ de tipo _Fecha_ a Paseo](#uc-eliminar-fecha-a-paseo)
+ - [Listar _fecha_ de tipo _Fecha_ a Paseo](#uc-listar-fecha-a-paseo)
 
 
 
+ - [Crear _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-crear-caracteristica-a-paseo)
+ - [Editar _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-editar-caracteristica-a-paseo)
+ - [Eliminar _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-eliminar-caracteristica-a-paseo)
+ - [Listar _caracteristica_ de tipo _Caracteristica_ a Paseo](#uc-listar-caracteristica-a-paseo)
 
 
 ### UC Crear paseo
@@ -2618,71 +2618,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _caracteristica_ de tipo _Caracteristica_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Crear caracteristica |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor crea caracteristica en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de crear Caracteristica.|
-|                        | 4. El  completa el formulario de Caracteristica.|
-|                        | 5. Se guardan cambios de Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC editar _caracteristica_ de tipo _Caracteristica_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Editar caracteristica |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor edita caracteristica en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de editar Caracteristica.|
-|                        | 4. El  completa el formulario de Caracteristica.|
-|                        | 5. Se guardan cambios de Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC eliminar _caracteristica_ de tipo _Caracteristica_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Eliminar caracteristica |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor elimina caracteristica en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de eliminar Caracteristica.|
-|                        | 4. La aplicación elimina Caracteristica de Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC Listar _caracteristica_ de tipo _Caracteristica_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
-|Nombre caso de uso:| Listar caracteristica |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor lista caracteristica en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Paseo.|
-|                        | 3. La aplicación muestra la información de caracteristica asociadas a Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-### UC crear _fecha_ de tipo _Fecha_ a Paseo
+### UC crear _fecha_ a Paseo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -2699,7 +2635,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _fecha_ de tipo _Fecha_ a Paseo
+### UC editar _fecha_ a Paseo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -2716,7 +2652,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _fecha_ de tipo _Fecha_ a Paseo
+### UC eliminar _fecha_ a Paseo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -2732,7 +2668,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _fecha_ de tipo _Fecha_ a Paseo
+### UC Listar _fecha_ a Paseo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -2749,6 +2685,70 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
+### UC crear _caracteristica_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Crear caracteristica |
+|Autor: | @Generated |
+|Actor:|  |
+|Resumen:| El actor crea caracteristica en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
+|                        | 2. El  selecciona la opción de Paseo.|
+|                        | 3. El  selecciona la opción de crear Caracteristica.|
+|                        | 4. El  completa el formulario de Caracteristica.|
+|                        | 5. Se guardan cambios de Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC editar _caracteristica_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Editar caracteristica |
+|Autor: | @Generated |
+|Actor:|  |
+|Resumen:| El actor edita caracteristica en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
+|                        | 2. El  selecciona la opción de Paseo.|
+|                        | 3. El  selecciona la opción de editar Caracteristica.|
+|                        | 4. El  completa el formulario de Caracteristica.|
+|                        | 5. Se guardan cambios de Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC eliminar _caracteristica_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Eliminar caracteristica |
+|Autor: | @Generated |
+|Actor:|  |
+|Resumen:| El actor elimina caracteristica en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
+|                        | 2. El  selecciona la opción de Paseo.|
+|                        | 3. El  selecciona la opción de eliminar Caracteristica.|
+|                        | 4. La aplicación elimina Caracteristica de Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Listar _caracteristica_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R0 |
+|Nombre caso de uso:| Listar caracteristica |
+|Autor: | @Generated |
+|Actor:|  |
+|Resumen:| El actor lista caracteristica en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
+|                        | 2. El  selecciona la opción Paseo.|
+|                        | 3. La aplicación muestra la información de caracteristica asociadas a Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
 
 
 ## Entidad Fecha - Casos de Uso
@@ -3663,10 +3663,10 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _comentario_ de tipo _Comentario_ a Historia](#uc-crear-comentario-de-tipo-comentario-a-historia)
- - [Editar _comentario_ de tipo _Comentario_ a Historia](#uc-editar-comentario-de-tipo-comentario-a-historia)
- - [Eliminar _comentario_ de tipo _Comentario_ a Historia](#uc-eliminar-comentario-de-tipo-comentario-a-historia)
- - [Listar _comentario_ de tipo _Comentario_ a Historia](#uc-listar-comentario-de-tipo-comentario-a-historia)
+ - [Crear _comentario_ de tipo _Comentario_ a Historia](#uc-crear-comentario-a-historia)
+ - [Editar _comentario_ de tipo _Comentario_ a Historia](#uc-editar-comentario-a-historia)
+ - [Eliminar _comentario_ de tipo _Comentario_ a Historia](#uc-eliminar-comentario-a-historia)
+ - [Listar _comentario_ de tipo _Comentario_ a Historia](#uc-listar-comentario-a-historia)
 
 
 
@@ -3740,7 +3740,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _comentario_ de tipo _Comentario_ a Historia
+### UC crear _comentario_ a Historia
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -3757,7 +3757,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _comentario_ de tipo _Comentario_ a Historia
+### UC editar _comentario_ a Historia
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -3774,7 +3774,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _comentario_ de tipo _Comentario_ a Historia
+### UC eliminar _comentario_ a Historia
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -3790,7 +3790,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _comentario_ de tipo _Comentario_ a Historia
+### UC Listar _comentario_ a Historia
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -3818,18 +3818,18 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _viaje_ de tipo _Viaje_ a Usuario](#uc-crear-viaje-de-tipo-viaje-a-usuario)
- - [Editar _viaje_ de tipo _Viaje_ a Usuario](#uc-editar-viaje-de-tipo-viaje-a-usuario)
- - [Eliminar _viaje_ de tipo _Viaje_ a Usuario](#uc-eliminar-viaje-de-tipo-viaje-a-usuario)
- - [Listar _viaje_ de tipo _Viaje_ a Usuario](#uc-listar-viaje-de-tipo-viaje-a-usuario)
- - [Crear _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-crear-vehiculo-de-tipo-vehiculo-a-usuario)
- - [Editar _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-editar-vehiculo-de-tipo-vehiculo-a-usuario)
- - [Eliminar _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-eliminar-vehiculo-de-tipo-vehiculo-a-usuario)
- - [Listar _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-listar-vehiculo-de-tipo-vehiculo-a-usuario)
- - [Crear _multa_ de tipo _Multa_ a Usuario](#uc-crear-multa-de-tipo-multa-a-usuario)
- - [Editar _multa_ de tipo _Multa_ a Usuario](#uc-editar-multa-de-tipo-multa-a-usuario)
- - [Eliminar _multa_ de tipo _Multa_ a Usuario](#uc-eliminar-multa-de-tipo-multa-a-usuario)
- - [Listar _multa_ de tipo _Multa_ a Usuario](#uc-listar-multa-de-tipo-multa-a-usuario)
+ - [Crear _viaje_ de tipo _Viaje_ a Usuario](#uc-crear-viaje-a-usuario)
+ - [Editar _viaje_ de tipo _Viaje_ a Usuario](#uc-editar-viaje-a-usuario)
+ - [Eliminar _viaje_ de tipo _Viaje_ a Usuario](#uc-eliminar-viaje-a-usuario)
+ - [Listar _viaje_ de tipo _Viaje_ a Usuario](#uc-listar-viaje-a-usuario)
+ - [Crear _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-crear-vehiculo-a-usuario)
+ - [Editar _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-editar-vehiculo-a-usuario)
+ - [Eliminar _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-eliminar-vehiculo-a-usuario)
+ - [Listar _vehiculo_ de tipo _Vehiculo_ a Usuario](#uc-listar-vehiculo-a-usuario)
+ - [Crear _multa_ de tipo _Multa_ a Usuario](#uc-crear-multa-a-usuario)
+ - [Editar _multa_ de tipo _Multa_ a Usuario](#uc-editar-multa-a-usuario)
+ - [Eliminar _multa_ de tipo _Multa_ a Usuario](#uc-eliminar-multa-a-usuario)
+ - [Listar _multa_ de tipo _Multa_ a Usuario](#uc-listar-multa-a-usuario)
 
 
 ### UC Crear usuario
@@ -3903,7 +3903,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _viaje_ de tipo _Viaje_ a Usuario
+### UC crear _viaje_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -3920,7 +3920,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _viaje_ de tipo _Viaje_ a Usuario
+### UC editar _viaje_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -3937,7 +3937,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _viaje_ de tipo _Viaje_ a Usuario
+### UC eliminar _viaje_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -3953,7 +3953,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _viaje_ de tipo _Viaje_ a Usuario
+### UC Listar _viaje_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -3967,7 +3967,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de viaje asociadas a Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
-### UC crear _vehiculo_ de tipo _Vehiculo_ a Usuario
+### UC crear _vehiculo_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -3984,7 +3984,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _vehiculo_ de tipo _Vehiculo_ a Usuario
+### UC editar _vehiculo_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4001,7 +4001,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _vehiculo_ de tipo _Vehiculo_ a Usuario
+### UC eliminar _vehiculo_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4017,7 +4017,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _vehiculo_ de tipo _Vehiculo_ a Usuario
+### UC Listar _vehiculo_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -4031,7 +4031,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de vehiculo asociadas a Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
-### UC crear _multa_ de tipo _Multa_ a Usuario
+### UC crear _multa_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4048,7 +4048,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _multa_ de tipo _Multa_ a Usuario
+### UC editar _multa_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4065,7 +4065,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _multa_ de tipo _Multa_ a Usuario
+### UC eliminar _multa_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4081,7 +4081,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _multa_ de tipo _Multa_ a Usuario
+### UC Listar _multa_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -4298,8 +4298,8 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 2. El actor selecciona la opción de crear Viaje el formulario de registro se despliega.|
 |                        | 3. El actor digita la información del formulario de Viaje con los campos de: _nombre_ , _ciudadDestino_ de tipo _Ciudad_
 , _vehiculo_ de tipo _Vehiculo_
-, _detalleViaje_ de tipo _DetalleViaje_
 , _ciudadOrigen_ de tipo _Ciudad_
+, _detalleViaje_ de tipo _DetalleViaje_
 .|                        
 |                        | 4. Se guardan cambios de Viaje.|
 |Postcondición:|  |
@@ -4319,8 +4319,8 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 2. El actor selecciona la opción de editar Viaje el formulario de registro se despliega.|
 |                        | 3. El actor digita la información del formulario de Viaje con los campos de: _nombre_ , _ciudadDestino_ de tipo _Ciudad_
 , _vehiculo_ de tipo _Vehiculo_
-, _detalleViaje_ de tipo _DetalleViaje_
 , _ciudadOrigen_ de tipo _Ciudad_
+, _detalleViaje_ de tipo _DetalleViaje_
 .|
 |                        | 4. Se guardan cambios de Viaje.|
 |Postcondición:|  |
@@ -4786,10 +4786,10 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
  - [Eliminar anfitrion](#uc-eliminar-anfitrion)
 
 
- - [Crear _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-crear-vivienda-de-tipo-vivienda-a-anfitrion)
- - [Editar _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-editar-vivienda-de-tipo-vivienda-a-anfitrion)
- - [Eliminar _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-eliminar-vivienda-de-tipo-vivienda-a-anfitrion)
- - [Listar _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-listar-vivienda-de-tipo-vivienda-a-anfitrion)
+ - [Crear _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-crear-vivienda-a-anfitrion)
+ - [Editar _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-editar-vivienda-a-anfitrion)
+ - [Eliminar _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-eliminar-vivienda-a-anfitrion)
+ - [Listar _vivienda_ de tipo _Vivienda_ a Anfitrion](#uc-listar-vivienda-a-anfitrion)
 
 
 ### UC Crear anfitrion
@@ -4859,7 +4859,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _vivienda_ de tipo _Vivienda_ a Anfitrion
+### UC crear _vivienda_ a Anfitrion
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4876,7 +4876,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _vivienda_ de tipo _Vivienda_ a Anfitrion
+### UC editar _vivienda_ a Anfitrion
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4893,7 +4893,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _vivienda_ de tipo _Vivienda_ a Anfitrion
+### UC eliminar _vivienda_ a Anfitrion
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -4909,7 +4909,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _vivienda_ de tipo _Vivienda_ a Anfitrion
+### UC Listar _vivienda_ a Anfitrion
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -4933,11 +4933,11 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _multa_ de tipo _Multa_ a Viajero](#uc-crear-multa-de-tipo-multa-a-viajero)
- - [Editar _multa_ de tipo _Multa_ a Viajero](#uc-editar-multa-de-tipo-multa-a-viajero)
- - [Eliminar _multa_ de tipo _Multa_ a Viajero](#uc-eliminar-multa-de-tipo-multa-a-viajero)
- - [Listar _multa_ de tipo _Multa_ a Viajero](#uc-listar-multa-de-tipo-multa-a-viajero)
 
+ - [Crear _multa_ de tipo _Multa_ a Viajero](#uc-crear-multa-a-viajero)
+ - [Editar _multa_ de tipo _Multa_ a Viajero](#uc-editar-multa-a-viajero)
+ - [Eliminar _multa_ de tipo _Multa_ a Viajero](#uc-eliminar-multa-a-viajero)
+ - [Listar _multa_ de tipo _Multa_ a Viajero](#uc-listar-multa-a-viajero)
 
 
 ### UC Crear viajero
@@ -5008,7 +5008,8 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _multa_ de tipo _Multa_ a Viajero
+
+### UC crear _multa_ a Viajero
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -5025,7 +5026,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _multa_ de tipo _Multa_ a Viajero
+### UC editar _multa_ a Viajero
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -5042,7 +5043,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _multa_ de tipo _Multa_ a Viajero
+### UC eliminar _multa_ a Viajero
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -5058,7 +5059,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _multa_ de tipo _Multa_ a Viajero
+### UC Listar _multa_ a Viajero
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -5072,7 +5073,6 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |                        | 3. La aplicación muestra la información de multa asociadas a Viajero.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad TipoIdentificacion - Casos de Uso
@@ -5162,10 +5162,10 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
- - [Crear _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-crear-habitacion-de-tipo-habitacion-a-vivienda)
- - [Editar _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-editar-habitacion-de-tipo-habitacion-a-vivienda)
- - [Eliminar _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-eliminar-habitacion-de-tipo-habitacion-a-vivienda)
- - [Listar _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-listar-habitacion-de-tipo-habitacion-a-vivienda)
+ - [Crear _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-crear-habitacion-a-vivienda)
+ - [Editar _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-editar-habitacion-a-vivienda)
+ - [Eliminar _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-eliminar-habitacion-a-vivienda)
+ - [Listar _habitacion_ de tipo _Habitacion_ a Vivienda](#uc-listar-habitacion-a-vivienda)
 
 
 ### UC Crear vivienda
@@ -5239,7 +5239,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 
-### UC crear _habitacion_ de tipo _Habitacion_ a Vivienda
+### UC crear _habitacion_ a Vivienda
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -5256,7 +5256,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC editar _habitacion_ de tipo _Habitacion_ a Vivienda
+### UC editar _habitacion_ a Vivienda
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -5273,7 +5273,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC eliminar _habitacion_ de tipo _Habitacion_ a Vivienda
+### UC eliminar _habitacion_ a Vivienda
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
@@ -5289,7 +5289,7 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Postcondición:|  |
 |Caminos de excepción ||
 
-### UC Listar _habitacion_ de tipo _Habitacion_ a Vivienda
+### UC Listar _habitacion_ a Vivienda
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0 |
@@ -5570,8 +5570,8 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de crear Reserva el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _habitacion_ de tipo _Habitacion_
-, _multa_ de tipo _Multa_
+|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _multa_ de tipo _Multa_
+, _habitacion_ de tipo _Habitacion_
 .|                        
 |                        | 4. Se guardan cambios de Reserva.|
 |Postcondición:|  |
@@ -5589,8 +5589,8 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de editar Reserva el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _habitacion_ de tipo _Habitacion_
-, _multa_ de tipo _Multa_
+|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _multa_ de tipo _Multa_
+, _habitacion_ de tipo _Habitacion_
 .|
 |                        | 4. Se guardan cambios de Reserva.|
 |Postcondición:|  |
@@ -5722,4 +5722,3 @@ Acceleo generator to create a markdown with UC CRUD from a Class Diagram created
 
 
 [Volver arriba](#lista-de-entidades)
-
