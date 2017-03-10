@@ -59,6 +59,9 @@
  - [Consultar feria](#uc-consultar-feria)
  - [Editar feria](#uc-editar-feria)
  - [Eliminar feria](#uc-eliminar-feria)
+ - [Agregar _artesano_ a Feria](#uc-agregar-artesano-a-feria)
+ - [Listar _artesano_ a Feria](#uc-listar-artesano-a-feria)
+ - [Eliminar _artesano_ a Feria](#uc-eliminar-artesano-a-feria)
 
  - [Agregar _boleta_ a Feria](#uc-agregar-boleta-a-feria)
  - [Listar _boleta_ a Feria](#uc-listar-boleta-a-feria)
@@ -67,17 +70,16 @@
 
 
 
-
-
  - [Crear _salon_ a Feria](#uc-crear-salon-a-feria)
  - [Editar _salon_ a Feria](#uc-editar-salon-a-feria)
  - [Eliminar _salon_ a Feria](#uc-eliminar-salon-a-feria)
  - [Listar _salon_ a Feria](#uc-listar-salon-a-feria)
+
+
  - [Crear _pabellon_ a Feria](#uc-crear-pabellon-a-feria)
  - [Editar _pabellon_ a Feria](#uc-editar-pabellon-a-feria)
  - [Eliminar _pabellon_ a Feria](#uc-eliminar-pabellon-a-feria)
  - [Listar _pabellon_ a Feria](#uc-listar-pabellon-a-feria)
-
 
 
 ### UC Crear feria
@@ -144,6 +146,52 @@
 |Caminos de excepción ||
 
 
+### UC Agregar _artesano_ a Feria
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Agregar artesano |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor agrega artesano en la aplicación a Feria.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria para agregar .|
+|                        | 3. El actor selecciona la opción de agregar artesano.|
+|                        | 4. El actor selecciona artesano.|
+|                        | 5. Se guardan cambios de Feria.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Listar _artesano_ a Feria
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Listar artesano |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor lista artesano en la aplicación a Feria.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de listar Feria.|
+|                        | 3. La aplicación muestra la información de artesano asociadas a Feria.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Eliminar _artesano_ a Feria
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Eliminar artesano |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor elimina artesano en la aplicación a Feria.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de eliminar artesano para Feria.|
+|                        | 3. La aplicación elimina artesano de Feria.|
+|Postcondición:|  |
+|Caminos de excepción ||
 
 ### UC Agregar _boleta_ a Feria
 | Item | Descripción |
@@ -151,13 +199,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Agregar boleta |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor agrega boleta en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Feria para agregar .|
-|                        | 3. El  selecciona la opción de agregar boleta.|
-|                        | 4. El  selecciona boleta.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria para agregar .|
+|                        | 3. El actor selecciona la opción de agregar boleta.|
+|                        | 4. El actor selecciona boleta.|
 |                        | 5. Se guardan cambios de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -168,11 +216,11 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Listar boleta |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista boleta en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de listar Feria.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de listar Feria.|
 |                        | 3. La aplicación muestra la información de boleta asociadas a Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -183,16 +231,14 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar boleta |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina boleta en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de eliminar boleta para Feria.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de eliminar boleta para Feria.|
 |                        | 3. La aplicación elimina boleta de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
-
 
 
 
@@ -204,13 +250,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear salon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea salon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Feria.|
-|                        | 3. El  selecciona la opción de crear Salon.|
-|                        | 4. El  completa el formulario de Salon.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria.|
+|                        | 3. El actor selecciona la opción de crear Salon.|
+|                        | 4. El actor completa el formulario de Salon.|
 |                        | 5. Se guardan cambios de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -221,13 +267,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar salon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita salon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Feria.|
-|                        | 3. El  selecciona la opción de editar Salon.|
-|                        | 4. El  completa el formulario de Salon.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria.|
+|                        | 3. El actor selecciona la opción de editar Salon.|
+|                        | 4. El actor completa el formulario de Salon.|
 |                        | 5. Se guardan cambios de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -238,12 +284,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar salon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina salon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Feria.|
-|                        | 3. El  selecciona la opción de eliminar Salon.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria.|
+|                        | 3. El actor selecciona la opción de eliminar Salon.|
 |                        | 4. La aplicación elimina Salon de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -254,27 +300,29 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar salon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista salon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Feria.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Feria.|
 |                        | 3. La aplicación muestra la información de salon asociadas a Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
+
+
 ### UC crear _pabellon_ a Feria
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear pabellon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea pabellon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Feria.|
-|                        | 3. El  selecciona la opción de crear Pabellon.|
-|                        | 4. El  completa el formulario de Pabellon.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria.|
+|                        | 3. El actor selecciona la opción de crear Pabellon.|
+|                        | 4. El actor completa el formulario de Pabellon.|
 |                        | 5. Se guardan cambios de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -285,13 +333,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar pabellon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita pabellon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Feria.|
-|                        | 3. El  selecciona la opción de editar Pabellon.|
-|                        | 4. El  completa el formulario de Pabellon.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria.|
+|                        | 3. El actor selecciona la opción de editar Pabellon.|
+|                        | 4. El actor completa el formulario de Pabellon.|
 |                        | 5. Se guardan cambios de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -302,12 +350,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar pabellon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina pabellon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Feria.|
-|                        | 3. El  selecciona la opción de eliminar Pabellon.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Feria.|
+|                        | 3. El actor selecciona la opción de eliminar Pabellon.|
 |                        | 4. La aplicación elimina Pabellon de Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -318,15 +366,14 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar pabellon |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista pabellon en la aplicación a Feria.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Feria.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Feria.|
 |                        | 3. La aplicación muestra la información de pabellon asociadas a Feria.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad Ciudad - Casos de Uso
@@ -418,12 +465,10 @@
 
 
 
-
  - [Crear _obra_ a Artesano](#uc-crear-obra-a-artesano)
  - [Editar _obra_ a Artesano](#uc-editar-obra-a-artesano)
  - [Eliminar _obra_ a Artesano](#uc-eliminar-obra-a-artesano)
  - [Listar _obra_ a Artesano](#uc-listar-obra-a-artesano)
-
 
 
 ### UC Crear artesano
@@ -437,7 +482,8 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de crear Artesano el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Artesano con los campos de: _nombre_ .|                        
+|                        | 3. El actor digita la información del formulario de Artesano con los campos de: _nombre_ , _puesto_ de tipo _Puesto_
+.|                        
 |                        | 4. Se guardan cambios de Artesano.|
 |Postcondición:|  |
 |Caminos de excepción | |
@@ -454,7 +500,8 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de editar Artesano el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Artesano con los campos de: _nombre_ .|
+|                        | 3. El actor digita la información del formulario de Artesano con los campos de: _nombre_ , _puesto_ de tipo _Puesto_
+.|
 |                        | 4. Se guardan cambios de Artesano.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -495,20 +542,19 @@
 
 
 
-
 ### UC crear _obra_ a Artesano
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear obra |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea obra en la aplicación a Artesano.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Artesano.|
-|                        | 3. El  selecciona la opción de crear Obra.|
-|                        | 4. El  completa el formulario de Obra.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Artesano.|
+|                        | 3. El actor selecciona la opción de crear Obra.|
+|                        | 4. El actor completa el formulario de Obra.|
 |                        | 5. Se guardan cambios de Artesano.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -519,13 +565,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar obra |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita obra en la aplicación a Artesano.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Artesano.|
-|                        | 3. El  selecciona la opción de editar Obra.|
-|                        | 4. El  completa el formulario de Obra.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Artesano.|
+|                        | 3. El actor selecciona la opción de editar Obra.|
+|                        | 4. El actor completa el formulario de Obra.|
 |                        | 5. Se guardan cambios de Artesano.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -536,12 +582,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar obra |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina obra en la aplicación a Artesano.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Artesano.|
-|                        | 3. El  selecciona la opción de eliminar Obra.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Artesano.|
+|                        | 3. El actor selecciona la opción de eliminar Obra.|
 |                        | 4. La aplicación elimina Obra de Artesano.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -552,15 +598,14 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar obra |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista obra en la aplicación a Artesano.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Artesano.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Artesano.|
 |                        | 3. La aplicación muestra la información de obra asociadas a Artesano.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad Puesto - Casos de Uso
@@ -568,10 +613,6 @@
  - [Consultar puesto](#uc-consultar-puesto)
  - [Editar puesto](#uc-editar-puesto)
  - [Eliminar puesto](#uc-eliminar-puesto)
-
-
-
-
 
 
 
@@ -586,8 +627,7 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de crear Puesto el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Puesto con los campos de: _ubicacion_ , _tamaño_ , _precio_ , _descripcion_ , _artesano_ de tipo _Artesano_
-.|                        
+|                        | 3. El actor digita la información del formulario de Puesto con los campos de: _ubicacion_ , _tamaño_ , _precio_ , _descripcion_ .|                        
 |                        | 4. Se guardan cambios de Puesto.|
 |Postcondición:|  |
 |Caminos de excepción | |
@@ -604,8 +644,7 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de editar Puesto el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Puesto con los campos de: _ubicacion_ , _tamaño_ , _precio_ , _descripcion_ , _artesano_ de tipo _Artesano_
-.|
+|                        | 3. El actor digita la información del formulario de Puesto con los campos de: _ubicacion_ , _tamaño_ , _precio_ , _descripcion_ .|
 |                        | 4. Se guardan cambios de Puesto.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -645,17 +684,15 @@
 
 
 
-
-
-
-
 ## Entidad Pabellon - Casos de Uso
  - [Crear pabellon](#uc-crear-pabellon)
  - [Consultar pabellon](#uc-consultar-pabellon)
  - [Editar pabellon](#uc-editar-pabellon)
  - [Eliminar pabellon](#uc-eliminar-pabellon)
 
-
+ - [Agregar _puesto_ a Pabellon](#uc-agregar-puesto-a-pabellon)
+ - [Listar _puesto_ a Pabellon](#uc-listar-puesto-a-pabellon)
+ - [Eliminar _puesto_ a Pabellon](#uc-eliminar-puesto-a-pabellon)
 
 
 
@@ -726,7 +763,52 @@
 
 
 
+### UC Agregar _puesto_ a Pabellon
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Agregar puesto |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor agrega puesto en la aplicación a Pabellon.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Pabellon para agregar .|
+|                        | 3. El actor selecciona la opción de agregar puesto.|
+|                        | 4. El actor selecciona puesto.|
+|                        | 5. Se guardan cambios de Pabellon.|
+|Postcondición:|  |
+|Caminos de excepción ||
 
+### UC Listar _puesto_ a Pabellon
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Listar puesto |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor lista puesto en la aplicación a Pabellon.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de listar Pabellon.|
+|                        | 3. La aplicación muestra la información de puesto asociadas a Pabellon.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Eliminar _puesto_ a Pabellon
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Eliminar puesto |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor elimina puesto en la aplicación a Pabellon.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de eliminar puesto para Pabellon.|
+|                        | 3. La aplicación elimina puesto de Pabellon.|
+|Postcondición:|  |
+|Caminos de excepción ||
 
 
 
@@ -742,11 +824,11 @@
 
 
 
-
  - [Crear _comentarios_ a Obra](#uc-crear-comentarios-a-obra)
  - [Editar _comentarios_ a Obra](#uc-editar-comentarios-a-obra)
  - [Eliminar _comentarios_ a Obra](#uc-eliminar-comentarios-a-obra)
  - [Listar _comentarios_ a Obra](#uc-listar-comentarios-a-obra)
+
 
 
 
@@ -819,20 +901,19 @@
 
 
 
-
 ### UC crear _comentarios_ a Obra
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear comentarios |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea comentarios en la aplicación a Obra.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Obra.|
-|                        | 3. El  selecciona la opción de crear Comentario.|
-|                        | 4. El  completa el formulario de Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Obra.|
+|                        | 3. El actor selecciona la opción de crear Comentario.|
+|                        | 4. El actor completa el formulario de Comentario.|
 |                        | 5. Se guardan cambios de Obra.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -843,13 +924,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar comentarios |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita comentarios en la aplicación a Obra.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Obra.|
-|                        | 3. El  selecciona la opción de editar Comentario.|
-|                        | 4. El  completa el formulario de Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Obra.|
+|                        | 3. El actor selecciona la opción de editar Comentario.|
+|                        | 4. El actor completa el formulario de Comentario.|
 |                        | 5. Se guardan cambios de Obra.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -860,12 +941,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar comentarios |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina comentarios en la aplicación a Obra.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Obra.|
-|                        | 3. El  selecciona la opción de eliminar Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Obra.|
+|                        | 3. El actor selecciona la opción de eliminar Comentario.|
 |                        | 4. La aplicación elimina Comentario de Obra.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -876,14 +957,15 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar comentarios |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista comentarios en la aplicación a Obra.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Obra.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Obra.|
 |                        | 3. La aplicación muestra la información de comentarios asociadas a Obra.|
 |Postcondición:|  |
 |Caminos de excepción ||
+
 
 
 
@@ -892,8 +974,6 @@
  - [Consultar conferencia](#uc-consultar-conferencia)
  - [Editar conferencia](#uc-editar-conferencia)
  - [Eliminar conferencia](#uc-eliminar-conferencia)
-
-
 
 
 
@@ -961,8 +1041,6 @@
 |                        | 3. La aplicación eliminar Conferencia.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
-
 
 
 
@@ -1058,7 +1136,9 @@
  - [Consultar salon](#uc-consultar-salon)
  - [Editar salon](#uc-editar-salon)
  - [Eliminar salon](#uc-eliminar-salon)
-
+ - [Agregar _conferencia_ a Salon](#uc-agregar-conferencia-a-salon)
+ - [Listar _conferencia_ a Salon](#uc-listar-conferencia-a-salon)
+ - [Eliminar _conferencia_ a Salon](#uc-eliminar-conferencia-a-salon)
 
 
 
@@ -1129,7 +1209,52 @@
 |Caminos de excepción ||
 
 
+### UC Agregar _conferencia_ a Salon
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Agregar conferencia |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor agrega conferencia en la aplicación a Salon.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Salon para agregar .|
+|                        | 3. El actor selecciona la opción de agregar conferencia.|
+|                        | 4. El actor selecciona conferencia.|
+|                        | 5. Se guardan cambios de Salon.|
+|Postcondición:|  |
+|Caminos de excepción ||
 
+### UC Listar _conferencia_ a Salon
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Listar conferencia |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor lista conferencia en la aplicación a Salon.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de listar Salon.|
+|                        | 3. La aplicación muestra la información de conferencia asociadas a Salon.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Eliminar _conferencia_ a Salon
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Eliminar conferencia |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor elimina conferencia en la aplicación a Salon.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de eliminar conferencia para Salon.|
+|                        | 3. La aplicación elimina conferencia de Salon.|
+|Postcondición:|  |
+|Caminos de excepción ||
 
 
 
@@ -1230,11 +1355,11 @@
 
 
 
+
  - [Crear _espectaculo_ a Festival](#uc-crear-espectaculo-a-festival)
  - [Editar _espectaculo_ a Festival](#uc-editar-espectaculo-a-festival)
  - [Eliminar _espectaculo_ a Festival](#uc-eliminar-espectaculo-a-festival)
  - [Listar _espectaculo_ a Festival](#uc-listar-espectaculo-a-festival)
-
 
 
 
@@ -1307,19 +1432,20 @@
 
 
 
+
 ### UC crear _espectaculo_ a Festival
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear espectaculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea espectaculo en la aplicación a Festival.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Festival.|
-|                        | 3. El  selecciona la opción de crear Espectaculo.|
-|                        | 4. El  completa el formulario de Espectaculo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Festival.|
+|                        | 3. El actor selecciona la opción de crear Espectaculo.|
+|                        | 4. El actor completa el formulario de Espectaculo.|
 |                        | 5. Se guardan cambios de Festival.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -1330,13 +1456,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar espectaculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita espectaculo en la aplicación a Festival.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Festival.|
-|                        | 3. El  selecciona la opción de editar Espectaculo.|
-|                        | 4. El  completa el formulario de Espectaculo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Festival.|
+|                        | 3. El actor selecciona la opción de editar Espectaculo.|
+|                        | 4. El actor completa el formulario de Espectaculo.|
 |                        | 5. Se guardan cambios de Festival.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -1347,12 +1473,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar espectaculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina espectaculo en la aplicación a Festival.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Festival.|
-|                        | 3. El  selecciona la opción de eliminar Espectaculo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Festival.|
+|                        | 3. El actor selecciona la opción de eliminar Espectaculo.|
 |                        | 4. La aplicación elimina Espectaculo de Festival.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -1363,15 +1489,14 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar espectaculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista espectaculo en la aplicación a Festival.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Festival.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Festival.|
 |                        | 3. La aplicación muestra la información de espectaculo asociadas a Festival.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 
@@ -1544,12 +1669,12 @@
 
 
 
-
-
  - [Crear _programacion_ a Lugar](#uc-crear-programacion-a-lugar)
  - [Editar _programacion_ a Lugar](#uc-editar-programacion-a-lugar)
  - [Eliminar _programacion_ a Lugar](#uc-eliminar-programacion-a-lugar)
  - [Listar _programacion_ a Lugar](#uc-listar-programacion-a-lugar)
+
+
 
 
 ### UC Crear lugar
@@ -1621,21 +1746,19 @@
 
 
 
-
-
 ### UC crear _programacion_ a Lugar
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear programacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea programacion en la aplicación a Lugar.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Lugar.|
-|                        | 3. El  selecciona la opción de crear Programacion.|
-|                        | 4. El  completa el formulario de Programacion.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Lugar.|
+|                        | 3. El actor selecciona la opción de crear Programacion.|
+|                        | 4. El actor completa el formulario de Programacion.|
 |                        | 5. Se guardan cambios de Lugar.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -1646,13 +1769,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar programacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita programacion en la aplicación a Lugar.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Lugar.|
-|                        | 3. El  selecciona la opción de editar Programacion.|
-|                        | 4. El  completa el formulario de Programacion.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Lugar.|
+|                        | 3. El actor selecciona la opción de editar Programacion.|
+|                        | 4. El actor completa el formulario de Programacion.|
 |                        | 5. Se guardan cambios de Lugar.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -1663,12 +1786,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar programacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina programacion en la aplicación a Lugar.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Lugar.|
-|                        | 3. El  selecciona la opción de eliminar Programacion.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Lugar.|
+|                        | 3. El actor selecciona la opción de eliminar Programacion.|
 |                        | 4. La aplicación elimina Programacion de Lugar.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -1679,14 +1802,16 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar programacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista programacion en la aplicación a Lugar.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Lugar.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Lugar.|
 |                        | 3. La aplicación muestra la información de programacion asociadas a Lugar.|
 |Postcondición:|  |
 |Caminos de excepción ||
+
+
 
 
 ## Entidad Programacion - Casos de Uso
@@ -2027,11 +2152,11 @@
 
 
 
+
  - [Crear _comentario_ a Espectaculo](#uc-crear-comentario-a-espectaculo)
  - [Editar _comentario_ a Espectaculo](#uc-editar-comentario-a-espectaculo)
  - [Eliminar _comentario_ a Espectaculo](#uc-eliminar-comentario-a-espectaculo)
  - [Listar _comentario_ a Espectaculo](#uc-listar-comentario-a-espectaculo)
-
 
 
 ### UC Crear espectaculo
@@ -2108,19 +2233,20 @@
 
 
 
+
 ### UC crear _comentario_ a Espectaculo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea comentario en la aplicación a Espectaculo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Espectaculo.|
-|                        | 3. El  selecciona la opción de crear Comentario.|
-|                        | 4. El  completa el formulario de Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Espectaculo.|
+|                        | 3. El actor selecciona la opción de crear Comentario.|
+|                        | 4. El actor completa el formulario de Comentario.|
 |                        | 5. Se guardan cambios de Espectaculo.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -2131,13 +2257,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita comentario en la aplicación a Espectaculo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Espectaculo.|
-|                        | 3. El  selecciona la opción de editar Comentario.|
-|                        | 4. El  completa el formulario de Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Espectaculo.|
+|                        | 3. El actor selecciona la opción de editar Comentario.|
+|                        | 4. El actor completa el formulario de Comentario.|
 |                        | 5. Se guardan cambios de Espectaculo.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -2148,12 +2274,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina comentario en la aplicación a Espectaculo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Espectaculo.|
-|                        | 3. El  selecciona la opción de eliminar Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Espectaculo.|
+|                        | 3. El actor selecciona la opción de eliminar Comentario.|
 |                        | 4. La aplicación elimina Comentario de Espectaculo.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -2164,15 +2290,14 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista comentario en la aplicación a Espectaculo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Espectaculo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Espectaculo.|
 |                        | 3. La aplicación muestra la información de comentario asociadas a Espectaculo.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad Comentario - Casos de Uso
@@ -2526,17 +2651,17 @@
 
 
 
-
+ - [Crear _caracteristica_ a Paseo](#uc-crear-caracteristica-a-paseo)
+ - [Editar _caracteristica_ a Paseo](#uc-editar-caracteristica-a-paseo)
+ - [Eliminar _caracteristica_ a Paseo](#uc-eliminar-caracteristica-a-paseo)
+ - [Listar _caracteristica_ a Paseo](#uc-listar-caracteristica-a-paseo)
 
  - [Crear _fecha_ a Paseo](#uc-crear-fecha-a-paseo)
  - [Editar _fecha_ a Paseo](#uc-editar-fecha-a-paseo)
  - [Eliminar _fecha_ a Paseo](#uc-eliminar-fecha-a-paseo)
  - [Listar _fecha_ a Paseo](#uc-listar-fecha-a-paseo)
 
- - [Crear _caracteristica_ a Paseo](#uc-crear-caracteristica-a-paseo)
- - [Editar _caracteristica_ a Paseo](#uc-editar-caracteristica-a-paseo)
- - [Eliminar _caracteristica_ a Paseo](#uc-eliminar-caracteristica-a-paseo)
- - [Listar _caracteristica_ a Paseo](#uc-listar-caracteristica-a-paseo)
+
 
 
 ### UC Crear paseo
@@ -2612,86 +2737,19 @@
 
 
 
-
-
-### UC crear _fecha_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Crear fecha |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor crea fecha en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de crear Fecha.|
-|                        | 4. El  completa el formulario de Fecha.|
-|                        | 5. Se guardan cambios de Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC editar _fecha_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Editar fecha |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor edita fecha en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de editar Fecha.|
-|                        | 4. El  completa el formulario de Fecha.|
-|                        | 5. Se guardan cambios de Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC eliminar _fecha_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Eliminar fecha |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor elimina fecha en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de eliminar Fecha.|
-|                        | 4. La aplicación elimina Fecha de Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC Listar _fecha_ a Paseo
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
-|Nombre caso de uso:| Listar fecha |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor lista fecha en la aplicación a Paseo.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Paseo.|
-|                        | 3. La aplicación muestra la información de fecha asociadas a Paseo.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
 ### UC crear _caracteristica_ a Paseo
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear caracteristica |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea caracteristica en la aplicación a Paseo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de crear Caracteristica.|
-|                        | 4. El  completa el formulario de Caracteristica.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Paseo.|
+|                        | 3. El actor selecciona la opción de crear Caracteristica.|
+|                        | 4. El actor completa el formulario de Caracteristica.|
 |                        | 5. Se guardan cambios de Paseo.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -2702,13 +2760,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar caracteristica |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita caracteristica en la aplicación a Paseo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de editar Caracteristica.|
-|                        | 4. El  completa el formulario de Caracteristica.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Paseo.|
+|                        | 3. El actor selecciona la opción de editar Caracteristica.|
+|                        | 4. El actor completa el formulario de Caracteristica.|
 |                        | 5. Se guardan cambios de Paseo.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -2719,12 +2777,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar caracteristica |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina caracteristica en la aplicación a Paseo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Paseo.|
-|                        | 3. El  selecciona la opción de eliminar Caracteristica.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Paseo.|
+|                        | 3. El actor selecciona la opción de eliminar Caracteristica.|
 |                        | 4. La aplicación elimina Caracteristica de Paseo.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -2735,14 +2793,81 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar caracteristica |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista caracteristica en la aplicación a Paseo.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Paseo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Paseo.|
 |                        | 3. La aplicación muestra la información de caracteristica asociadas a Paseo.|
 |Postcondición:|  |
 |Caminos de excepción ||
+
+### UC crear _fecha_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Crear fecha |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor crea fecha en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Paseo.|
+|                        | 3. El actor selecciona la opción de crear Fecha.|
+|                        | 4. El actor completa el formulario de Fecha.|
+|                        | 5. Se guardan cambios de Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC editar _fecha_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Editar fecha |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor edita fecha en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Paseo.|
+|                        | 3. El actor selecciona la opción de editar Fecha.|
+|                        | 4. El actor completa el formulario de Fecha.|
+|                        | 5. Se guardan cambios de Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC eliminar _fecha_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Eliminar fecha |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor elimina fecha en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Paseo.|
+|                        | 3. El actor selecciona la opción de eliminar Fecha.|
+|                        | 4. La aplicación elimina Fecha de Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Listar _fecha_ a Paseo
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R0 |
+|Nombre caso de uso:| Listar fecha |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor lista fecha en la aplicación a Paseo.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Paseo.|
+|                        | 3. La aplicación muestra la información de fecha asociadas a Paseo.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+
 
 
 ## Entidad Fecha - Casos de Uso
@@ -3657,11 +3782,11 @@
 
 
 
+
  - [Crear _comentario_ a Historia](#uc-crear-comentario-a-historia)
  - [Editar _comentario_ a Historia](#uc-editar-comentario-a-historia)
  - [Eliminar _comentario_ a Historia](#uc-eliminar-comentario-a-historia)
  - [Listar _comentario_ a Historia](#uc-listar-comentario-a-historia)
-
 
 
 ### UC Crear historia
@@ -3734,19 +3859,20 @@
 
 
 
+
 ### UC crear _comentario_ a Historia
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea comentario en la aplicación a Historia.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Historia.|
-|                        | 3. El  selecciona la opción de crear Comentario.|
-|                        | 4. El  completa el formulario de Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Historia.|
+|                        | 3. El actor selecciona la opción de crear Comentario.|
+|                        | 4. El actor completa el formulario de Comentario.|
 |                        | 5. Se guardan cambios de Historia.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -3757,13 +3883,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita comentario en la aplicación a Historia.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Historia.|
-|                        | 3. El  selecciona la opción de editar Comentario.|
-|                        | 4. El  completa el formulario de Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Historia.|
+|                        | 3. El actor selecciona la opción de editar Comentario.|
+|                        | 4. El actor completa el formulario de Comentario.|
 |                        | 5. Se guardan cambios de Historia.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -3774,12 +3900,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina comentario en la aplicación a Historia.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Historia.|
-|                        | 3. El  selecciona la opción de eliminar Comentario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Historia.|
+|                        | 3. El actor selecciona la opción de eliminar Comentario.|
 |                        | 4. La aplicación elimina Comentario de Historia.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -3790,15 +3916,14 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar comentario |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista comentario en la aplicación a Historia.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Historia.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Historia.|
 |                        | 3. La aplicación muestra la información de comentario asociadas a Historia.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad Usuario - Casos de Uso
@@ -3811,15 +3936,15 @@
 
 
 
+ - [Crear _vehiculo_ a Usuario](#uc-crear-vehiculo-a-usuario)
+ - [Editar _vehiculo_ a Usuario](#uc-editar-vehiculo-a-usuario)
+ - [Eliminar _vehiculo_ a Usuario](#uc-eliminar-vehiculo-a-usuario)
+ - [Listar _vehiculo_ a Usuario](#uc-listar-vehiculo-a-usuario)
 
  - [Crear _viaje_ a Usuario](#uc-crear-viaje-a-usuario)
  - [Editar _viaje_ a Usuario](#uc-editar-viaje-a-usuario)
  - [Eliminar _viaje_ a Usuario](#uc-eliminar-viaje-a-usuario)
  - [Listar _viaje_ a Usuario](#uc-listar-viaje-a-usuario)
- - [Crear _vehiculo_ a Usuario](#uc-crear-vehiculo-a-usuario)
- - [Editar _vehiculo_ a Usuario](#uc-editar-vehiculo-a-usuario)
- - [Eliminar _vehiculo_ a Usuario](#uc-eliminar-vehiculo-a-usuario)
- - [Listar _vehiculo_ a Usuario](#uc-listar-vehiculo-a-usuario)
  - [Crear _multa_ a Usuario](#uc-crear-multa-a-usuario)
  - [Editar _multa_ a Usuario](#uc-editar-multa-a-usuario)
  - [Eliminar _multa_ a Usuario](#uc-eliminar-multa-a-usuario)
@@ -3896,84 +4021,19 @@
 
 
 
-
-### UC crear _viaje_ a Usuario
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Crear viaje |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor crea viaje en la aplicación a Usuario.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de crear Viaje.|
-|                        | 4. El  completa el formulario de Viaje.|
-|                        | 5. Se guardan cambios de Usuario.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC editar _viaje_ a Usuario
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Editar viaje |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor edita viaje en la aplicación a Usuario.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de editar Viaje.|
-|                        | 4. El  completa el formulario de Viaje.|
-|                        | 5. Se guardan cambios de Usuario.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC eliminar _viaje_ a Usuario
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Eliminar viaje |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor elimina viaje en la aplicación a Usuario.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de eliminar Viaje.|
-|                        | 4. La aplicación elimina Viaje de Usuario.|
-|Postcondición:|  |
-|Caminos de excepción ||
-
-### UC Listar _viaje_ a Usuario
-| Item | Descripción |
-|----------------------|-------------------------------------------|
-|Id caso de uso:| R0 |
-|Nombre caso de uso:| Listar viaje |
-|Autor: | @Generated |
-|Actor:|  |
-|Resumen:| El actor lista viaje en la aplicación a Usuario.|
-|Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Usuario.|
-|                        | 3. La aplicación muestra la información de viaje asociadas a Usuario.|
-|Postcondición:|  |
-|Caminos de excepción ||
 ### UC crear _vehiculo_ a Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear vehiculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea vehiculo en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de crear Vehiculo.|
-|                        | 4. El  completa el formulario de Vehiculo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de crear Vehiculo.|
+|                        | 4. El actor completa el formulario de Vehiculo.|
 |                        | 5. Se guardan cambios de Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -3984,13 +4044,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar vehiculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita vehiculo en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de editar Vehiculo.|
-|                        | 4. El  completa el formulario de Vehiculo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de editar Vehiculo.|
+|                        | 4. El actor completa el formulario de Vehiculo.|
 |                        | 5. Se guardan cambios de Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4001,12 +4061,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar vehiculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina vehiculo en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de eliminar Vehiculo.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de eliminar Vehiculo.|
 |                        | 4. La aplicación elimina Vehiculo de Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4017,12 +4077,77 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar vehiculo |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista vehiculo en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Usuario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Usuario.|
 |                        | 3. La aplicación muestra la información de vehiculo asociadas a Usuario.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC crear _viaje_ a Usuario
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Crear viaje |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor crea viaje en la aplicación a Usuario.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de crear Viaje.|
+|                        | 4. El actor completa el formulario de Viaje.|
+|                        | 5. Se guardan cambios de Usuario.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC editar _viaje_ a Usuario
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Editar viaje |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor edita viaje en la aplicación a Usuario.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de editar Viaje.|
+|                        | 4. El actor completa el formulario de Viaje.|
+|                        | 5. Se guardan cambios de Usuario.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC eliminar _viaje_ a Usuario
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R000 |
+|Nombre caso de uso:| Eliminar viaje |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor elimina viaje en la aplicación a Usuario.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de eliminar Viaje.|
+|                        | 4. La aplicación elimina Viaje de Usuario.|
+|Postcondición:|  |
+|Caminos de excepción ||
+
+### UC Listar _viaje_ a Usuario
+| Item | Descripción |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| R0 |
+|Nombre caso de uso:| Listar viaje |
+|Autor: | @Generated |
+|Actor:| Actor |
+|Resumen:| El actor lista viaje en la aplicación a Usuario.|
+|Precondición: | |
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Usuario.|
+|                        | 3. La aplicación muestra la información de viaje asociadas a Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
 ### UC crear _multa_ a Usuario
@@ -4031,13 +4156,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea multa en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de crear Multa.|
-|                        | 4. El  completa el formulario de Multa.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de crear Multa.|
+|                        | 4. El actor completa el formulario de Multa.|
 |                        | 5. Se guardan cambios de Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4048,13 +4173,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita multa en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de editar Multa.|
-|                        | 4. El  completa el formulario de Multa.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de editar Multa.|
+|                        | 4. El actor completa el formulario de Multa.|
 |                        | 5. Se guardan cambios de Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4065,12 +4190,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina multa en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Usuario.|
-|                        | 3. El  selecciona la opción de eliminar Multa.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Usuario.|
+|                        | 3. El actor selecciona la opción de eliminar Multa.|
 |                        | 4. La aplicación elimina Multa de Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4081,11 +4206,11 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista multa en la aplicación a Usuario.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Usuario.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Usuario.|
 |                        | 3. La aplicación muestra la información de multa asociadas a Usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4290,10 +4415,10 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de crear Viaje el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Viaje con los campos de: _nombre_ , _vehiculo_ de tipo _Vehiculo_
-, _detalleViaje_ de tipo _DetalleViaje_
-, _ciudadOrigen_ de tipo _Ciudad_
+|                        | 3. El actor digita la información del formulario de Viaje con los campos de: _nombre_ , _detalleViaje_ de tipo _DetalleViaje_
 , _ciudadDestino_ de tipo _Ciudad_
+, _ciudadOrigen_ de tipo _Ciudad_
+, _vehiculo_ de tipo _Vehiculo_
 .|                        
 |                        | 4. Se guardan cambios de Viaje.|
 |Postcondición:|  |
@@ -4311,10 +4436,10 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de editar Viaje el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Viaje con los campos de: _nombre_ , _vehiculo_ de tipo _Vehiculo_
-, _detalleViaje_ de tipo _DetalleViaje_
-, _ciudadOrigen_ de tipo _Ciudad_
+|                        | 3. El actor digita la información del formulario de Viaje con los campos de: _nombre_ , _detalleViaje_ de tipo _DetalleViaje_
 , _ciudadDestino_ de tipo _Ciudad_
+, _ciudadOrigen_ de tipo _Ciudad_
+, _vehiculo_ de tipo _Vehiculo_
 .|
 |                        | 4. Se guardan cambios de Viaje.|
 |Postcondición:|  |
@@ -4859,13 +4984,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear vivienda |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea vivienda en la aplicación a Anfitrion.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Anfitrion.|
-|                        | 3. El  selecciona la opción de crear Vivienda.|
-|                        | 4. El  completa el formulario de Vivienda.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Anfitrion.|
+|                        | 3. El actor selecciona la opción de crear Vivienda.|
+|                        | 4. El actor completa el formulario de Vivienda.|
 |                        | 5. Se guardan cambios de Anfitrion.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4876,13 +5001,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar vivienda |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita vivienda en la aplicación a Anfitrion.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Anfitrion.|
-|                        | 3. El  selecciona la opción de editar Vivienda.|
-|                        | 4. El  completa el formulario de Vivienda.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Anfitrion.|
+|                        | 3. El actor selecciona la opción de editar Vivienda.|
+|                        | 4. El actor completa el formulario de Vivienda.|
 |                        | 5. Se guardan cambios de Anfitrion.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4893,12 +5018,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar vivienda |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina vivienda en la aplicación a Anfitrion.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Anfitrion.|
-|                        | 3. El  selecciona la opción de eliminar Vivienda.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Anfitrion.|
+|                        | 3. El actor selecciona la opción de eliminar Vivienda.|
 |                        | 4. La aplicación elimina Vivienda de Anfitrion.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4909,11 +5034,11 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar vivienda |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista vivienda en la aplicación a Anfitrion.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Anfitrion.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Anfitrion.|
 |                        | 3. La aplicación muestra la información de vivienda asociadas a Anfitrion.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -4927,11 +5052,11 @@
 
 
 
+
  - [Crear _multa_ a Viajero](#uc-crear-multa-a-viajero)
  - [Editar _multa_ a Viajero](#uc-editar-multa-a-viajero)
  - [Eliminar _multa_ a Viajero](#uc-eliminar-multa-a-viajero)
  - [Listar _multa_ a Viajero](#uc-listar-multa-a-viajero)
-
 
 
 ### UC Crear viajero
@@ -5002,19 +5127,20 @@
 
 
 
+
 ### UC crear _multa_ a Viajero
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea multa en la aplicación a Viajero.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Viajero.|
-|                        | 3. El  selecciona la opción de crear Multa.|
-|                        | 4. El  completa el formulario de Multa.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Viajero.|
+|                        | 3. El actor selecciona la opción de crear Multa.|
+|                        | 4. El actor completa el formulario de Multa.|
 |                        | 5. Se guardan cambios de Viajero.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -5025,13 +5151,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita multa en la aplicación a Viajero.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Viajero.|
-|                        | 3. El  selecciona la opción de editar Multa.|
-|                        | 4. El  completa el formulario de Multa.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Viajero.|
+|                        | 3. El actor selecciona la opción de editar Multa.|
+|                        | 4. El actor completa el formulario de Multa.|
 |                        | 5. Se guardan cambios de Viajero.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -5042,12 +5168,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina multa en la aplicación a Viajero.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Viajero.|
-|                        | 3. El  selecciona la opción de eliminar Multa.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Viajero.|
+|                        | 3. El actor selecciona la opción de eliminar Multa.|
 |                        | 4. La aplicación elimina Multa de Viajero.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -5058,15 +5184,14 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar multa |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista multa en la aplicación a Viajero.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Viajero.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Viajero.|
 |                        | 3. La aplicación muestra la información de multa asociadas a Viajero.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
 
 
 ## Entidad TipoIdentificacion - Casos de Uso
@@ -5154,12 +5279,12 @@
 
 
 
+
+
  - [Crear _habitacion_ a Vivienda](#uc-crear-habitacion-a-vivienda)
  - [Editar _habitacion_ a Vivienda](#uc-editar-habitacion-a-vivienda)
  - [Eliminar _habitacion_ a Vivienda](#uc-eliminar-habitacion-a-vivienda)
  - [Listar _habitacion_ a Vivienda](#uc-listar-habitacion-a-vivienda)
-
-
 
 
 ### UC Crear vivienda
@@ -5231,19 +5356,21 @@
 
 
 
+
+
 ### UC crear _habitacion_ a Vivienda
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Crear habitacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor crea habitacion en la aplicación a Vivienda.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Vivienda.|
-|                        | 3. El  selecciona la opción de crear Habitacion.|
-|                        | 4. El  completa el formulario de Habitacion.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Vivienda.|
+|                        | 3. El actor selecciona la opción de crear Habitacion.|
+|                        | 4. El actor completa el formulario de Habitacion.|
 |                        | 5. Se guardan cambios de Vivienda.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -5254,13 +5381,13 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Editar habitacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor edita habitacion en la aplicación a Vivienda.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Vivienda.|
-|                        | 3. El  selecciona la opción de editar Habitacion.|
-|                        | 4. El  completa el formulario de Habitacion.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Vivienda.|
+|                        | 3. El actor selecciona la opción de editar Habitacion.|
+|                        | 4. El actor completa el formulario de Habitacion.|
 |                        | 5. Se guardan cambios de Vivienda.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -5271,12 +5398,12 @@
 |Id caso de uso:| R000 |
 |Nombre caso de uso:| Eliminar habitacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor elimina habitacion en la aplicación a Vivienda.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción de Vivienda.|
-|                        | 3. El  selecciona la opción de eliminar Habitacion.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción de Vivienda.|
+|                        | 3. El actor selecciona la opción de eliminar Habitacion.|
 |                        | 4. La aplicación elimina Habitacion de Vivienda.|
 |Postcondición:|  |
 |Caminos de excepción ||
@@ -5287,16 +5414,14 @@
 |Id caso de uso:| R0 |
 |Nombre caso de uso:| Listar habitacion |
 |Autor: | @Generated |
-|Actor:|  |
+|Actor:| Actor |
 |Resumen:| El actor lista habitacion en la aplicación a Vivienda.|
 |Precondición: | |
-|Curso básico de eventos:| 1. El  ingresa a la aplicación.|
-|                        | 2. El  selecciona la opción Vivienda.|
+|Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
+|                        | 2. El actor selecciona la opción Vivienda.|
 |                        | 3. La aplicación muestra la información de habitacion asociadas a Vivienda.|
 |Postcondición:|  |
 |Caminos de excepción ||
-
-
 
 
 ## Entidad Habitacion - Casos de Uso
@@ -5564,8 +5689,8 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de crear Reserva el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _multa_ de tipo _Multa_
-, _habitacion_ de tipo _Habitacion_
+|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _habitacion_ de tipo _Habitacion_
+, _multa_ de tipo _Multa_
 .|                        
 |                        | 4. Se guardan cambios de Reserva.|
 |Postcondición:|  |
@@ -5583,8 +5708,8 @@
 |Precondición: | |
 |Curso básico de eventos:| 1. El actor ingresa a la aplicación.|
 |                        | 2. El actor selecciona la opción de editar Reserva el formulario de registro se despliega.|
-|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _multa_ de tipo _Multa_
-, _habitacion_ de tipo _Habitacion_
+|                        | 3. El actor digita la información del formulario de Reserva con los campos de: _fechaInicio_ , _fechaFin_ , _habitacion_ de tipo _Habitacion_
+, _multa_ de tipo _Multa_
 .|
 |                        | 4. Se guardan cambios de Reserva.|
 |Postcondición:|  |
