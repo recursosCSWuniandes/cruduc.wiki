@@ -14,32 +14,32 @@ Caso 1
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
-|Nombre caso de uso:| Crear User |
+|Nombre caso de uso:| Crear Usuario |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
-|Resumen:| El actor crea User en la aplicación |
+|Resumen:| El actor crea un usuario en la aplicación |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Empleado, Profesor ingresa a la aplicación|
-|                        | 2. EL Empleado, Profesor selecciona la opción de crear User el formulario de registro se despliega.|
-|                        | 3. EL Empleado, Profesor digita la información del formulario de User con los campos de: _name_ , _age_ |                        
-|                        | 4. Se guardan cambios de User.|
+|Curso básico de eventos:| 1. El Empleado, Profesor ingresa a la aplicación|
+|                        | 2. EL Empleado, Profesor selecciona la opción de crear usuario, el formulario de registro se despliega.|
+|                        | 3. EL Empleado, Profesor digita la información del formulario de usuario con los campos de: _nombre_ , _edad_ |                        
+|                        | 4. Se guardan los cambios de usuario.|
 |Postcondición:|  |
 |Caminos de excepción | |
 
 
-### UC Editar user
+### UC Editar Usuario
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
-|Nombre caso de uso:| Editar User |
+|Nombre caso de uso:| Editar Usuario |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
-|Resumen:| El actor edita User en la aplicación |
+|Resumen:| El actor edita el usuario en la aplicación |
 |Precondición: | |
-|Curso bósico de eventos:| 1. El Empleado, Profesor ingresa a la aplicación|
-|                        | 2. EL Empleado, Profesor selecciona la opción de editar User el formulario de registro se despliega.|
-|                        | 3. EL Empleado, Profesor digita la información del formulario de User con los campos de: _name_ , _age_ |
-|                        | 4. Se guardan cambios de User.|
+|Curso básico de eventos:| 1. El Empleado, Profesor ingresa a la aplicación|
+|                        | 2. EL Empleado, Profesor selecciona la opción de editar usuario, el formulario de registro se despliega.|
+|                        | 3. EL Empleado, Profesor digita la información del formulario de usuario con los campos de: _nombre_ , _edad_ |
+|                        | 4. Se guardan cambios de usuario.|
 |Postcondición:|  |
 |Caminos de excepción ||
 
