@@ -14,39 +14,39 @@ Caso 1
 | Item | Descripción |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R000 |
-|Nombre caso de uso:| Crear Usuario |
+|Nombre caso de uso:| Crear User |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
-|Resumen:| El actor crea un usuario en la aplicaci&oacute;n |
+|Resumen:| El actor crea un User en la aplicaci&oacute;n |
 |Precondición: | |
 |Curso básico de eventos:| 1. El Empleado, Profesor ingresa a la aplicación|
-|                        | 2. EL Empleado, Profesor selecciona la opción de crear usuario, el formulario de registro se despliega.|
-|                        | 3. EL Empleado, Profesor digita la información del formulario de usuario con los campos de: _nombre_ , _edad_ |                        
-|                        | 4. Se guardan los cambios de usuario.|
+|                        | 2. EL Empleado, Profesor selecciona la opción de crear User, el formulario de registro se despliega.|
+|                        | 3. EL Empleado, Profesor digita la información del formulario de user con los campos de: _name_ , _age_ |                        
+|                        | 4. Se guardan los cambios de user.|
 |Postcondición:|  |
 |Caminos de excepción | |
 
 
-### UC Editar Usuario
+### UC Editar User
 | Item | Descripción |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
-|Nombre caso de uso:| Editar Usuario |
+|Id caso de uso:| R001 |
+|Nombre caso de uso:| Editar User|
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
-|Resumen:| El actor edita el usuario en la aplicación |
+|Resumen:| El actor edita el user en la aplicación |
 |Precondición: | |
 |Curso básico de eventos:| 1. El Empleado, Profesor ingresa a la aplicación|
-|                        | 2. EL Empleado, Profesor selecciona la opción de editar usuario, el formulario de registro se despliega.|
-|                        | 3. EL Empleado, Profesor digita la información del formulario de usuario con los campos de: _nombre_ , _edad_ |
-|                        | 4. Se guardan cambios de usuario.|
+|                        | 2. EL Empleado, Profesor selecciona la opción de editar user, el formulario de registro se despliega.|
+|                        | 3. EL Empleado, Profesor digita la información del formulario de usercon los campos de: _name_ , _age_ |
+|                        | 4. Se guardan cambios de user.|
 |Postcondición:|  |
 |Caminos de excepción ||
 
 ### UC Consultar user
 | Item | Descripción |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
+|Id caso de uso:| R002 |
 |Nombre caso de uso:| Consultar User |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
@@ -61,7 +61,7 @@ Caso 1
 ### UC Eliminar user
 | Item | Descripción |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R000 |
+|Id caso de uso:| R003 |
 |Nombre caso de uso:| Eliminar User |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
