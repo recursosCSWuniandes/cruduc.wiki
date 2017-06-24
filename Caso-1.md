@@ -17,7 +17,7 @@ Caso 1
 |Nombre caso de uso:| Crear Usuario |
 |Autor: | @Generated |
 |Actor:| Empleado, Profesor |
-|Resumen:| El actor crea un usuario en la aplicación |
+|Resumen:| El actor crea un usuario en la aplicaci&oacute;n |
 |Precondición: | |
 |Curso básico de eventos:| 1. El Empleado, Profesor ingresa a la aplicación|
 |                        | 2. EL Empleado, Profesor selecciona la opción de crear usuario, el formulario de registro se despliega.|
